@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python_bin="${G1_PYTHON:-python}"
+if [[ -z "${G1_PYTHON:-}" ]] && ! command -v "$python_bin" >/dev/null 2>&1; then
+  python_bin=python3
+fi
+if [[ "$python_bin" == */* && "$python_bin" != /* ]]; then
+  python_bin="$PWD/$python_bin"
+fi
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+mode="${1:-}"
+if [[ $# -gt 0 ]]; then shift; fi
+case "$mode" in
+  baseline) exec "$python_bin" -B simulation.py "$@" ;;
+  train) exec "$python_bin" -B train.py "$@" ;;
+  eval) exec "$python_bin" -B evaluate.py "$@" ;;
+  replay) MUJOCO_GL=glfw exec "$python_bin" -B playback.py replay "$@" ;;
+  video) MUJOCO_GL=egl exec "$python_bin" -B playback.py video "$@" ;;
+  *) echo "Usage: ./demo {baseline|train|eval|replay|video} [options]" >&2; exit 2 ;;
+esac

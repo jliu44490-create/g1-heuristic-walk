@@ -1,0 +1,226 @@
+{
+  "cem_80419": [
+    {
+      "round": 0,
+      "trials": 72,
+      "criteria_passes": 0,
+      "criteria_failures": {
+        "torso tilt above 60 deg": 59,
+        "fewer than six alternating steps": 60,
+        "support slip above comparison limits": 51,
+        "forward below 1 m": 1
+      },
+      "best_score": 2.2897739253670633,
+      "mean_score": -14.18105880852648,
+      "incumbent_score": 2.2897739253670633,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 1,
+      "trials": 72,
+      "criteria_passes": 4,
+      "criteria_failures": {
+        "support slip above comparison limits": 60,
+        "torso tilt above 60 deg": 41,
+        "fewer than six alternating steps": 25
+      },
+      "best_score": 14.400217609713735,
+      "mean_score": -5.567567218236548,
+      "incumbent_score": 14.400217609713735,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 2,
+      "trials": 72,
+      "criteria_passes": 12,
+      "criteria_failures": {
+        "support slip above comparison limits": 56,
+        "torso tilt above 60 deg": 19,
+        "fewer than six alternating steps": 20
+      },
+      "best_score": 15.38375452101733,
+      "mean_score": 0.06628157351373476,
+      "incumbent_score": 15.38375452101733,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 3,
+      "trials": 72,
+      "criteria_passes": 42,
+      "criteria_failures": {
+        "support slip above comparison limits": 30,
+        "torso tilt above 60 deg": 6,
+        "fewer than six alternating steps": 1
+      },
+      "best_score": 15.38375452101733,
+      "mean_score": 9.455544575738173,
+      "incumbent_score": 15.38375452101733,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 4,
+      "trials": 72,
+      "criteria_passes": 42,
+      "criteria_failures": {
+        "support slip above comparison limits": 30,
+        "fewer than six alternating steps": 3,
+        "torso tilt above 60 deg": 3
+      },
+      "best_score": 16.759972228651318,
+      "mean_score": 11.012169276515744,
+      "incumbent_score": 16.759972228651318,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 5,
+      "trials": 72,
+      "criteria_passes": 33,
+      "criteria_failures": {
+        "support slip above comparison limits": 39,
+        "torso tilt above 60 deg": 6
+      },
+      "best_score": 17.575553105529043,
+      "mean_score": 12.288440943681804,
+      "incumbent_score": 17.575553105529043,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 6,
+      "trials": 72,
+      "criteria_passes": 41,
+      "criteria_failures": {
+        "support slip above comparison limits": 31,
+        "torso tilt above 60 deg": 11
+      },
+      "best_score": 18.526487630717057,
+      "mean_score": 13.08736987127611,
+      "incumbent_score": 18.526487630717057,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 7,
+      "trials": 72,
+      "criteria_passes": 72,
+      "criteria_failures": {},
+      "best_score": 18.92757380875637,
+      "mean_score": 17.36306690773289,
+      "incumbent_score": 18.92757380875637,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    },
+    {
+      "round": 8,
+      "trials": 72,
+      "criteria_passes": 72,
+      "criteria_failures": {},
+      "best_score": 18.92757380875637,
+      "mean_score": 18.058104612348586,
+      "incumbent_score": 18.92757380875637,
+      "controller_sha256": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08"
+    }
+  ],
+  "cem_60481": [
+    {
+      "round": 0,
+      "trials": 72,
+      "criteria_passes": 37,
+      "criteria_failures": {
+        "support slip above comparison limits": 34,
+        "torso tilt above 60 deg": 21,
+        "fewer than six alternating steps": 4,
+        "pelvis below 0.48 m": 1
+      },
+      "best_score": 20.040183733266595,
+      "mean_score": 2.4784214340907824,
+      "incumbent_score": 20.040183733266595,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 1,
+      "trials": 72,
+      "criteria_passes": 55,
+      "criteria_failures": {
+        "support slip above comparison limits": 17,
+        "torso tilt above 60 deg": 5
+      },
+      "best_score": 21.023592871588505,
+      "mean_score": 10.55948851946749,
+      "incumbent_score": 21.023592871588505,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 2,
+      "trials": 72,
+      "criteria_passes": 63,
+      "criteria_failures": {
+        "support slip above comparison limits": 9,
+        "torso tilt above 60 deg": 5
+      },
+      "best_score": 21.023592871588505,
+      "mean_score": 11.912675309937036,
+      "incumbent_score": 21.023592871588505,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 3,
+      "trials": 72,
+      "criteria_passes": 64,
+      "criteria_failures": {
+        "torso tilt above 60 deg": 6,
+        "support slip above comparison limits": 6
+      },
+      "best_score": 21.086316517613533,
+      "mean_score": 14.107658995725378,
+      "incumbent_score": 21.086316517613533,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 4,
+      "trials": 72,
+      "criteria_passes": 67,
+      "criteria_failures": {
+        "torso tilt above 60 deg": 5,
+        "support slip above comparison limits": 5
+      },
+      "best_score": 21.639268347503403,
+      "mean_score": 16.619760299494413,
+      "incumbent_score": 21.639268347503403,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 5,
+      "trials": 72,
+      "criteria_passes": 70,
+      "criteria_failures": {
+        "torso tilt above 60 deg": 2,
+        "support slip above comparison limits": 2
+      },
+      "best_score": 21.877634492984615,
+      "mean_score": 19.319862743903048,
+      "incumbent_score": 21.877634492984615,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 6,
+      "trials": 72,
+      "criteria_passes": 72,
+      "criteria_failures": {},
+      "best_score": 22.74227849815059,
+      "mean_score": 21.044268767013772,
+      "incumbent_score": 22.74227849815059,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    },
+    {
+      "round": 7,
+      "trials": 72,
+      "criteria_passes": 67,
+      "criteria_failures": {
+        "torso tilt above 60 deg": 5,
+        "support slip above comparison limits": 5
+      },
+      "best_score": 22.74227849815059,
+      "mean_score": 20.202026474228123,
+      "incumbent_score": 22.74227849815059,
+      "controller_sha256": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89"
+    }
+  ]
+}

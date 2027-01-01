@@ -1,0 +1,4 @@
+/.venv/
+/demos/g1_heuristic_walk/runs/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,187 @@
+{
+  "seed": 60481,
+  "rounds": 8,
+  "population": 24,
+  "seconds": 10.0,
+  "workers": 12,
+  "train_states": [
+    {
+      "name": "nominal",
+      "rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "train_roll",
+      "rpy_deg": [
+        0.45,
+        -0.25,
+        0
+      ],
+      "velocity": [
+        0.025,
+        -0.018,
+        0,
+        0.025,
+        0.015,
+        0
+      ]
+    },
+    {
+      "name": "train_pitch",
+      "rpy_deg": [
+        -0.4,
+        0.55,
+        0
+      ],
+      "velocity": [
+        -0.018,
+        0.012,
+        0,
+        -0.025,
+        -0.02,
+        0.01
+      ]
+    }
+  ],
+  "source": {
+    "baseline.py": "0a80c36682614179f0a7a6987962ed021abd04561185a1d9e072b930d27a8a2c",
+    "controller.py": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89",
+    "model.py": "f832dc8a86cbc9c71af8c4db98e0b0ef7dfce3dd4de3880d72199bc611ea074c",
+    "simulation.py": "6dff95d8a1ee6d34b79342592221063f6dabf26aeba1c43231e741009b961f31",
+    "train.py": "314fc8addf6539a3ed8bc1b82bb54f67b704203ab09ced4960de1e2e5f1ac175"
+  },
+  "model": {
+    "scene.xml": "a05f5b2f5d166c5b5ad4766a404eab7f5c6071245b7d658551139236d38eb63d",
+    "g1_29dof.xml": "423e28bd718b19f7a65cda539b6f794ddbb268b4b9bdbd85f4bd982b30729617"
+  },
+  "numpy": "2.4.6",
+  "mujoco": "3.10.0",
+  "start_file": "artifacts/cem_80419/best.json",
+  "started_utc": "2027-01-01T13:16:30.845897+00:00",
+  "bounds": {
+    "stride_hz": [
+      1.45,
+      3.05
+    ],
+    "stride_rad_per_mps": [
+      0.09,
+      0.36
+    ],
+    "knee_lift_rad": [
+      0.24,
+      0.78
+    ],
+    "lift_hip_share": [
+      0.04,
+      0.56
+    ],
+    "pitch_rate_s": [
+      0.0,
+      0.17
+    ],
+    "roll_rate_s": [
+      0.0,
+      0.16
+    ],
+    "speed_feedback": [
+      0.02,
+      0.42
+    ],
+    "lateral_feedback": [
+      0.09,
+      0.42
+    ],
+    "contact_feedback": [
+      0.08,
+      1.35
+    ],
+    "support_roll_rad": [
+      -0.05,
+      0.08
+    ],
+    "lean_rad": [
+      0.0,
+      0.13
+    ],
+    "roll_width_rad": [
+      0.0,
+      0.1
+    ],
+    "swing_offset": [
+      -0.5,
+      0.07
+    ],
+    "motor_kp_scale": [
+      0.48,
+      1.15
+    ],
+    "motor_kd_scale": [
+      0.65,
+      1.65
+    ],
+    "heading_feedback": [
+      -0.42,
+      0.1
+    ],
+    "lane_feedback": [
+      -0.35,
+      1.3
+    ],
+    "heading_lane_gain": [
+      -0.2,
+      0.85
+    ]
+  },
+  "initial_mean": {
+    "stride_hz": 2.387574318614033,
+    "stride_rad_per_mps": 0.11571505953411429,
+    "knee_lift_rad": 0.579276116232754,
+    "lift_hip_share": 0.23243270027053928,
+    "pitch_rate_s": 0.04674160963350682,
+    "roll_rate_s": 0.05837897136841867,
+    "speed_feedback": 0.09136797571034963,
+    "lateral_feedback": 0.29188603002191427,
+    "contact_feedback": 0.24020612309626624,
+    "support_roll_rad": 0.00884880011564715,
+    "lean_rad": 0.07864723647585496,
+    "roll_width_rad": 0.03042263596927612,
+    "swing_offset": -0.19306258285447256,
+    "motor_kp_scale": 0.8405578800029353,
+    "motor_kd_scale": 1.11332828736203,
+    "heading_feedback": -0.12,
+    "lane_feedback": 0.32,
+    "heading_lane_gain": 0.26
+  },
+  "initial_std": {
+    "stride_hz": 0.138,
+    "stride_rad_per_mps": 0.033,
+    "knee_lift_rad": 0.06,
+    "lift_hip_share": 0.051000000000000004,
+    "pitch_rate_s": 0.021,
+    "roll_rate_s": 0.015,
+    "speed_feedback": 0.048,
+    "lateral_feedback": 0.036,
+    "contact_feedback": 0.144,
+    "support_roll_rad": 0.015,
+    "lean_rad": 0.015,
+    "roll_width_rad": 0.012,
+    "swing_offset": 0.042,
+    "motor_kp_scale": 0.06,
+    "motor_kd_scale": 0.096,
+    "heading_feedback": 0.13,
+    "lane_feedback": 0.4,
+    "heading_lane_gain": 0.28
+  },
+  "algorithm": "diagonal CEM"
+}

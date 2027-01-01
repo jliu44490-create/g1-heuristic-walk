@@ -1,0 +1,133 @@
+{
+  "round": 6,
+  "candidate": 15,
+  "score": 22.74227849815059,
+  "params": {
+    "stride_hz": 2.259393746588486,
+    "stride_rad_per_mps": 0.11206512321067204,
+    "knee_lift_rad": 0.5531897439750793,
+    "lift_hip_share": 0.21462653453321753,
+    "pitch_rate_s": 0.03879548414944967,
+    "roll_rate_s": 0.06025110560272413,
+    "speed_feedback": 0.09774142335637592,
+    "lateral_feedback": 0.31706066847950964,
+    "contact_feedback": 0.22774731152315017,
+    "support_roll_rad": 0.011405182750643743,
+    "lean_rad": 0.06827466036548117,
+    "roll_width_rad": 0.027945113073208367,
+    "swing_offset": -0.17053561362746855,
+    "motor_kp_scale": 0.891035451027569,
+    "motor_kd_scale": 1.1240530691534625,
+    "heading_feedback": -0.12068970909754421,
+    "lane_feedback": 0.6431888602733647,
+    "heading_lane_gain": 0.19397667377307662
+  },
+  "metrics": [
+    {
+      "initial": {
+        "name": "nominal",
+        "rpy_deg": [
+          0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "survived_s": 10.000000000000009,
+      "fell": false,
+      "fall_time_s": null,
+      "fall_reason": null,
+      "forward_m": 3.0247242752635914,
+      "lateral_m": 0.15179256244981873,
+      "max_lateral_m": 0.40884904662804095,
+      "alternating_steps": 32,
+      "effective_landings": 33,
+      "support_slip_m": 0.7628894180622839,
+      "slip_speed_mps": 0.058058555408093016,
+      "max_stance_slip_m": 0.03549326752791035,
+      "peak_tilt_deg": 7.584255002411212
+    },
+    {
+      "initial": {
+        "name": "train_roll",
+        "rpy_deg": [
+          0.45,
+          -0.25,
+          0
+        ],
+        "velocity": [
+          0.025,
+          -0.018,
+          0,
+          0.025,
+          0.015,
+          0
+        ]
+      },
+      "survived_s": 10.000000000000009,
+      "fell": false,
+      "fall_time_s": null,
+      "fall_reason": null,
+      "forward_m": 3.0223823195228885,
+      "lateral_m": 0.16663006528338412,
+      "max_lateral_m": 0.40733017340523175,
+      "alternating_steps": 32,
+      "effective_landings": 33,
+      "support_slip_m": 0.7654405079235578,
+      "slip_speed_mps": 0.05818185678957253,
+      "max_stance_slip_m": 0.03361732093629846,
+      "peak_tilt_deg": 7.501700412226066
+    },
+    {
+      "initial": {
+        "name": "train_pitch",
+        "rpy_deg": [
+          -0.4,
+          0.55,
+          0
+        ],
+        "velocity": [
+          -0.018,
+          0.012,
+          0,
+          -0.025,
+          -0.02,
+          0.01
+        ]
+      },
+      "survived_s": 10.000000000000009,
+      "fell": false,
+      "fall_time_s": null,
+      "fall_reason": null,
+      "forward_m": 2.9905658708522864,
+      "lateral_m": 0.1826838542599085,
+      "max_lateral_m": 0.41332839246576186,
+      "alternating_steps": 32,
+      "effective_landings": 33,
+      "support_slip_m": 0.7638462361884124,
+      "slip_speed_mps": 0.05810484072634039,
+      "max_stance_slip_m": 0.03039449354557522,
+      "peak_tilt_deg": 7.785441305521102
+    }
+  ],
+  "source": {
+    "baseline.py": "0a80c36682614179f0a7a6987962ed021abd04561185a1d9e072b930d27a8a2c",
+    "controller.py": "f08d948ef6b760af4597c4cfb03a70cf6b42eaf7b47fef6719257dde2b8a8f89",
+    "model.py": "f832dc8a86cbc9c71af8c4db98e0b0ef7dfce3dd4de3880d72199bc611ea074c",
+    "simulation.py": "6dff95d8a1ee6d34b79342592221063f6dabf26aeba1c43231e741009b961f31",
+    "train.py": "314fc8addf6539a3ed8bc1b82bb54f67b704203ab09ced4960de1e2e5f1ac175"
+  },
+  "seed": 60481,
+  "training_run": "cem_60481",
+  "selected_utc": "2027-01-01T13:18:52.172656+00:00",
+  "candidate_recorded_utc": "2027-01-01T13:18:06.220572+00:00",
+  "selection_rule": "Highest local objective across the three training states in the second CEM run",
+  "training_best_sha256": "77f3a3621959dda488469bb25b57e1e04b822d93dd1e7e97040a24483b759546"
+}

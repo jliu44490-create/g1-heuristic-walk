@@ -1,0 +1,169 @@
+{
+  "seed": 80419,
+  "rounds": 9,
+  "population": 24,
+  "seconds": 10.0,
+  "workers": 12,
+  "train_states": [
+    {
+      "name": "nominal",
+      "rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "train_roll",
+      "rpy_deg": [
+        0.45,
+        -0.25,
+        0
+      ],
+      "velocity": [
+        0.025,
+        -0.018,
+        0,
+        0.025,
+        0.015,
+        0
+      ]
+    },
+    {
+      "name": "train_pitch",
+      "rpy_deg": [
+        -0.4,
+        0.55,
+        0
+      ],
+      "velocity": [
+        -0.018,
+        0.012,
+        0,
+        -0.025,
+        -0.02,
+        0.01
+      ]
+    }
+  ],
+  "source": {
+    "baseline.py": "0a80c36682614179f0a7a6987962ed021abd04561185a1d9e072b930d27a8a2c",
+    "controller.py": "be8ed2a0366c31ca646beb3714db05e71886cf90ac861026ec0ab937b1c24a08",
+    "model.py": "f832dc8a86cbc9c71af8c4db98e0b0ef7dfce3dd4de3880d72199bc611ea074c",
+    "simulation.py": "6dff95d8a1ee6d34b79342592221063f6dabf26aeba1c43231e741009b961f31",
+    "train.py": "b8d59fedc27722718adad1b96756ea027177e10ff6ea6d3378c62fe2ba81fc71"
+  },
+  "model": {
+    "scene.xml": "a05f5b2f5d166c5b5ad4766a404eab7f5c6071245b7d658551139236d38eb63d",
+    "g1_29dof.xml": "423e28bd718b19f7a65cda539b6f794ddbb268b4b9bdbd85f4bd982b30729617"
+  },
+  "numpy": "2.4.6",
+  "mujoco": "3.10.0",
+  "start_file": null,
+  "started_utc": "2027-01-01T13:13:40.714325+00:00",
+  "bounds": {
+    "stride_hz": [
+      1.45,
+      3.05
+    ],
+    "stride_rad_per_mps": [
+      0.09,
+      0.36
+    ],
+    "knee_lift_rad": [
+      0.24,
+      0.78
+    ],
+    "lift_hip_share": [
+      0.04,
+      0.56
+    ],
+    "pitch_rate_s": [
+      0.0,
+      0.17
+    ],
+    "roll_rate_s": [
+      0.0,
+      0.16
+    ],
+    "speed_feedback": [
+      0.02,
+      0.42
+    ],
+    "lateral_feedback": [
+      0.09,
+      0.42
+    ],
+    "contact_feedback": [
+      0.08,
+      1.35
+    ],
+    "support_roll_rad": [
+      -0.05,
+      0.08
+    ],
+    "lean_rad": [
+      0.0,
+      0.13
+    ],
+    "roll_width_rad": [
+      0.0,
+      0.1
+    ],
+    "swing_offset": [
+      -0.5,
+      0.07
+    ],
+    "motor_kp_scale": [
+      0.48,
+      1.15
+    ],
+    "motor_kd_scale": [
+      0.65,
+      1.65
+    ]
+  },
+  "initial_mean": {
+    "stride_hz": 2.3,
+    "stride_rad_per_mps": 0.156,
+    "knee_lift_rad": 0.43,
+    "lift_hip_share": 0.29,
+    "pitch_rate_s": 0.05,
+    "roll_rate_s": 0.045,
+    "speed_feedback": 0.14,
+    "lateral_feedback": 0.21,
+    "contact_feedback": 0.48,
+    "support_roll_rad": 0.014,
+    "lean_rad": 0.048,
+    "roll_width_rad": 0.025,
+    "swing_offset": -0.26,
+    "motor_kp_scale": 0.84,
+    "motor_kd_scale": 1.09
+  },
+  "initial_std": {
+    "stride_hz": 0.23,
+    "stride_rad_per_mps": 0.055,
+    "knee_lift_rad": 0.1,
+    "lift_hip_share": 0.085,
+    "pitch_rate_s": 0.035,
+    "roll_rate_s": 0.025,
+    "speed_feedback": 0.08,
+    "lateral_feedback": 0.06,
+    "contact_feedback": 0.24,
+    "support_roll_rad": 0.025,
+    "lean_rad": 0.025,
+    "roll_width_rad": 0.02,
+    "swing_offset": 0.07,
+    "motor_kp_scale": 0.1,
+    "motor_kd_scale": 0.16
+  },
+  "algorithm": "diagonal CEM"
+}

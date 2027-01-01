@@ -1,0 +1,25 @@
+# Reproduction environment for CPython 3.11 on Linux x86-64.
+mujoco==3.10.0
+numpy==2.4.6
+scipy==1.15.3
+glfw==2.10.0
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+Pillow==11.3.0
+matplotlib==3.10.3
+
+# Transitive dependencies.
+absl-py==2.4.0
+contourpy==1.3.1
+cycler==0.11.0
+etils==1.14.0
+fonttools==4.55.3
+fsspec==2024.6.1
+kiwisolver==1.4.4
+packaging==23.0
+PyOpenGL==3.1.10
+pyparsing==3.0.9
+python-dateutil==2.9.0.post0
+six==1.17.0
+typing-extensions==4.16.0
+zipp==4.1.0
