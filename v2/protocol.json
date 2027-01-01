@@ -1,0 +1,25 @@
+{
+  "id": "item8-g1-hl-v2-20270101",
+  "v1_commit": "cef4822be0c8361c7770fe3516e7aef65fe83660",
+  "start": [-10, 0, 0.793],
+  "runtime": {"mujoco": "3.10.0", "numpy": "2.4.6", "scipy": "1.15.3", "python": "3.11.15"},
+  "physics": {"timestep_s": 0.002, "duration_s": 10, "gravity": [0,0,-9.81], "integrator": "Euler", "disable_autoreset": true, "episode_deadline_s": 90, "surface": "scene native flat floor", "sliding_override": "floor and eight collidable foot geoms; verify contact.friction[0:2] every active foot-floor contact"},
+  "initial": {"generator": "PCG64", "draw_order": ["roll_rad", "pitch_rad", "vx_mps", "vy_mps"], "uniform_abs_bounds": [0.015,0.015,0.02,0.02], "dedup_abs_tol": 1e-12},
+  "training": {"seeds": [81711,81712,81713], "command_mps": 0.30, "friction": 0.85, "start_step": 1500, "duration_steps": 50, "push_y_n": [0,-20,20], "candidate_cap_per_learning_arm": 24},
+  "holdout_contract": {"command_mps": 0.30, "friction": [0.65,0.85,1.05], "start_step": 2000, "duration_steps": 50, "push_y_n": [0,-30,30], "extra_command_mps": [0.20,0.40], "extra_friction": 0.85, "extra_push_y_n": 0, "initial_count": 3, "main_required": 22, "cell_required": 2, "extra_required_per_speed": 2},
+  "fall": {"pelvis_z_lt_m": 0.45, "torso_up_cos_lt": 0.7071067811865476, "contact": "active non-foot robot-world contact", "invalid": "nonfinite state, integration warning, timeout, unplanned timing transition, external force or friction mismatch, or missing measured foot contact"},
+  "landing": {"unloaded_lt_n": 10, "unloaded_steps": 20, "loaded_ge_n": 30, "loaded_steps": 15, "count": "adjacent left/right transitions sorted by confirmation time, with same-step ties in left/right order"},
+  "slip": {"support_gt_n": 0, "mean": "per-foot normal-force-weighted floor-relative tangential speed, integrated and divided by sum of both feet's support durations", "max_segment": "maximum integrated distance over any one continuous positive-load segment on either foot"},
+  "success": {"distance_ratio": [0.75,1.25], "alternations_ge": 8, "slip_le_mps": 0.08, "max_abs_y_le_m": 0.60, "require_full_duration_and_support": true},
+  "scoring": {"success": 100, "survival_fraction": 15, "distance_ratio_abs_error": -10, "alternations_capped_at_20": 0.25, "max_abs_y_m": -8, "slip_mps": -30, "world_vx_rmse_mps": -12, "fall": -20, "invalid": -100, "no_support_slip_mps": 1, "empty_rmse_mps": 1, "selection": "reject invalid or any increase in fall count; lexicographic (success count, fewer falls, 0.55 * worst score + 0.45 * mean score), strict improvement"},
+  "recovery": {"baseline_steps_before_push": 250, "trailing_window_steps": 100, "vx_tolerance_mps": 0.10, "abs_mean_vy_tolerance_mps": 0.10, "units": "earliest qualifying window end minus push end; null if not recovered or no push"},
+  "cem": {"cem_only_seed": 82101, "hl_cem_seed": 82102, "population": 5, "elite": 2, "rounds": 4, "initial_std_scale": 0.6, "floor_std_ratio": 0.12, "mean_old_weight": 0.30, "std_old_weight": 0.32},
+  "arms": {
+    "fixed": "exact released V1 controller and selected parameters; legacy internal 0.52 m/s signal starts at 1.2 s; world command is evaluator target",
+    "cem": "exact V1 controller; V1-bounded CEM parameters; 20 proposed candidates",
+    "hl": "live coding agent DSL submissions; V1 selected parameters throughout",
+    "hl_cem": "same live logic guesses initially at V1 selected parameters with independent evaluation and selection; then freeze its logic and run up to 20 CEM proposals within cap"
+  },
+  "pairing": "per episode lexicographic success, completed without fall or invalid, total score (tie if within 1e-9); report comparison with fixed and all pairs",
+  "archive": "native MuJoCo trajectories at each 2 ms interval and terminal qpos/qvel; raw contact rows from the solve at interval start; evaluated command and applied pelvis wrench, controls, and warmstart for action replay"
+}
