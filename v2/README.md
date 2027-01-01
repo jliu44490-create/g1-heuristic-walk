@@ -16,8 +16,9 @@ scratch=$(mktemp -d)
 "$py" -B v2/replay_v2.py \
   "$archive/live/hl/revisions/001/evaluation/train__T1-y+20.npz" --verify
 "$py" -B v2/replay_v2.py \
-  "$archive/live/hl/revisions/001/evaluation/train__T1-y+20.npz" \
-  --start 7.5 --end 9.8 --every 0.1 --video "$scratch/failed.mp4"
+  "$archive/live/hl/revisions/001/evaluation/train__T1-y+20.npz" --start 7.5 --end 9.8 --every 0.1
+"$py" -B v2/replay_v2.py \
+  "$archive/live/hl/revisions/001/evaluation/train__T1-y+20.npz" --video "$scratch/failed.mp4"
 "$py" -B v2/reproduce_v2.py --arm hl --revision 001 --output "$scratch/offline-001"
 ```
 

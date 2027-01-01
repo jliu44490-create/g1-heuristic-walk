@@ -1,0 +1,606 @@
+{
+  "arms": {
+    "cem": {
+      "failures": {
+        "distance": 9,
+        "incomplete_duration": 7,
+        "side_drift": 11,
+        "slip": 19,
+        "torso_tilt": 7
+      },
+      "gates": {
+        "cells": {
+          "0.65/+0": 0,
+          "0.65/+30": 0,
+          "0.65/-30": 1,
+          "0.85/+0": 3,
+          "0.85/+30": 1,
+          "0.85/-30": 3,
+          "1.05/+0": 0,
+          "1.05/+30": 0,
+          "1.05/-30": 0
+        },
+        "extra": {
+          "0.20": 0,
+          "0.40": 3
+        },
+        "full_pass": false,
+        "main": 8,
+        "main_pass": false,
+        "speed_pass": false
+      },
+      "holdout": {
+        "episode_wall_s": 185.51921912000398,
+        "episodes": 33,
+        "falls": 7,
+        "invalid": 0,
+        "score": 3.420801758372372,
+        "steps": 157212,
+        "successes": 11
+      },
+      "metrics": {
+        "alternations": {
+          "max": 37,
+          "mean": 33.84848484848485,
+          "min": 23,
+          "n": 33
+        },
+        "forward_m": {
+          "max": 4.320912442256265,
+          "mean": 3.2595186156633225,
+          "min": 2.693066641471101,
+          "n": 33
+        },
+        "max_abs_y_m": {
+          "max": 1.7440183246157523,
+          "mean": 0.5261533873101821,
+          "min": 0.18895726663306547,
+          "n": 33
+        },
+        "max_segment_slip_m": {
+          "max": 0.0826190946381523,
+          "mean": 0.04360790092561456,
+          "min": 0.034104087676985854,
+          "n": 33
+        },
+        "recovery_s": {
+          "max": 1.154,
+          "mean": 0.6956666666666668,
+          "min": 0.248,
+          "n": 18
+        },
+        "slip_mps": {
+          "max": 0.1102592434707919,
+          "mean": 0.08564579053500385,
+          "min": 0.07330677549739495,
+          "n": 33
+        },
+        "survived_s": {
+          "max": 10.0,
+          "mean": 9.528,
+          "min": 7.198,
+          "n": 33
+        },
+        "vx_rmse_mps": {
+          "max": 0.6357357416049444,
+          "mean": 0.2615734338235514,
+          "min": 0.16987296645427075,
+          "n": 33
+        }
+      },
+      "pre_cem": {
+        "aggregate": {
+          "episode_wall_s": 53.02463290700234,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 111.93050523250807,
+          "steps": 45000,
+          "successes": 9
+        },
+        "candidate": {
+          "params": {
+            "contact_feedback": 0.22774731152315017,
+            "heading_feedback": -0.12068970909754421,
+            "heading_lane_gain": 0.19397667377307662,
+            "knee_lift_rad": 0.5531897439750793,
+            "lane_feedback": 0.6431888602733647,
+            "lateral_feedback": 0.31706066847950964,
+            "lean_rad": 0.06827466036548117,
+            "lift_hip_share": 0.21462653453321753,
+            "motor_kd_scale": 1.1240530691534625,
+            "motor_kp_scale": 0.891035451027569,
+            "pitch_rate_s": 0.03879548414944967,
+            "roll_rate_s": 0.06025110560272413,
+            "roll_width_rad": 0.027945113073208367,
+            "speed_feedback": 0.09774142335637592,
+            "stride_hz": 2.259393746588486,
+            "stride_rad_per_mps": 0.11206512321067204,
+            "support_roll_rad": 0.011405182750643743,
+            "swing_offset": -0.17053561362746855
+          },
+          "source": ""
+        },
+        "evaluation": "fixed/evaluation/result.json",
+        "identity": "7b493db8044272a3f496f0c6cbf8e8356aacf1528fb1d8629b2d37026ebfa646",
+        "params_sha256": "2fc06c811507aebf8b3463becf2d5e2783755a6d694ed164f55b902ba12df5af",
+        "revision": "baseline",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "training": {
+        "aggregate": {
+          "episode_wall_s": 48.643220044999,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 112.51671054639856,
+          "steps": 45000,
+          "successes": 9
+        },
+        "attempts": 20,
+        "episode_wall_s": 1014.1238200830012,
+        "episodes": 180,
+        "evaluation": "cem/revisions/008/evaluation/result.json",
+        "identity": "eb8138467a800b272165ca3720cf52e0f8fa53f63e16cdec5623e9575ad512c7",
+        "journal_sha256": "6235f699ec7e8fabfa9344ff13f1625895ef1896bf1e75a8b689f428794766ea",
+        "learning_wall_s": 174.35777298700123,
+        "params_sha256": "a99811592261069b06d9d039250c36d6fdbaab878d268248a7b0b37a8a5eb029",
+        "remaining_cap": 4,
+        "revision": "008",
+        "simulated_attempts": 20,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "steps": 845840
+      }
+    },
+    "fixed": {
+      "failures": {
+        "distance": 12,
+        "incomplete_duration": 13,
+        "side_drift": 11,
+        "slip": 13,
+        "torso_tilt": 13
+      },
+      "gates": {
+        "cells": {
+          "0.65/+0": 0,
+          "0.65/+30": 0,
+          "0.65/-30": 0,
+          "0.85/+0": 3,
+          "0.85/+30": 2,
+          "0.85/-30": 3,
+          "1.05/+0": 3,
+          "1.05/+30": 0,
+          "1.05/-30": 3
+        },
+        "extra": {
+          "0.20": 0,
+          "0.40": 3
+        },
+        "full_pass": false,
+        "main": 14,
+        "main_pass": false,
+        "speed_pass": false
+      },
+      "holdout": {
+        "episode_wall_s": 165.47735899600593,
+        "episodes": 33,
+        "falls": 13,
+        "invalid": 0,
+        "score": 10.03372392740863,
+        "steps": 155721,
+        "successes": 17
+      },
+      "metrics": {
+        "alternations": {
+          "max": 34,
+          "mean": 31.575757575757574,
+          "min": 20,
+          "n": 33
+        },
+        "forward_m": {
+          "max": 4.290951419873482,
+          "mean": 3.293464315212948,
+          "min": 2.2244084553361043,
+          "n": 33
+        },
+        "max_abs_y_m": {
+          "max": 0.8660901888208431,
+          "mean": 0.5424175858683593,
+          "min": 0.355143315838424,
+          "n": 33
+        },
+        "max_segment_slip_m": {
+          "max": 0.06169107197177795,
+          "mean": 0.038006469463193304,
+          "min": 0.030052753718944364,
+          "n": 33
+        },
+        "recovery_s": {
+          "max": 1.354,
+          "mean": 0.47458823529411764,
+          "min": 0.2,
+          "n": 17
+        },
+        "slip_mps": {
+          "max": 0.10627733248126227,
+          "mean": 0.07571861359833987,
+          "min": 0.057272585893666114,
+          "n": 33
+        },
+        "survived_s": {
+          "max": 10.0,
+          "mean": 9.437636363636363,
+          "min": 6.87,
+          "n": 33
+        },
+        "vx_rmse_mps": {
+          "max": 0.6753767054513561,
+          "mean": 0.3007087953417418,
+          "min": 0.1676197060695294,
+          "n": 33
+        }
+      },
+      "training": {
+        "aggregate": {
+          "episode_wall_s": 53.02463290700234,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 111.93050523250807,
+          "steps": 45000,
+          "successes": 9
+        },
+        "attempts": 0,
+        "episode_wall_s": 0,
+        "episodes": 0,
+        "evaluation": "fixed/evaluation/result.json",
+        "identity": "7b493db8044272a3f496f0c6cbf8e8356aacf1528fb1d8629b2d37026ebfa646",
+        "journal_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "learning_wall_s": 0,
+        "params_sha256": "2fc06c811507aebf8b3463becf2d5e2783755a6d694ed164f55b902ba12df5af",
+        "remaining_cap": 24,
+        "revision": "baseline",
+        "simulated_attempts": 0,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "steps": 0
+      }
+    },
+    "hl": {
+      "failures": {
+        "distance": 12,
+        "incomplete_duration": 13,
+        "side_drift": 11,
+        "slip": 13,
+        "torso_tilt": 13
+      },
+      "gates": {
+        "cells": {
+          "0.65/+0": 0,
+          "0.65/+30": 0,
+          "0.65/-30": 0,
+          "0.85/+0": 3,
+          "0.85/+30": 2,
+          "0.85/-30": 3,
+          "1.05/+0": 3,
+          "1.05/+30": 0,
+          "1.05/-30": 3
+        },
+        "extra": {
+          "0.20": 0,
+          "0.40": 3
+        },
+        "full_pass": false,
+        "main": 14,
+        "main_pass": false,
+        "speed_pass": false
+      },
+      "holdout": {
+        "episode_wall_s": 155.4559766729908,
+        "episodes": 33,
+        "falls": 13,
+        "invalid": 0,
+        "score": 10.03372392740863,
+        "steps": 155721,
+        "successes": 17
+      },
+      "metrics": {
+        "alternations": {
+          "max": 34,
+          "mean": 31.575757575757574,
+          "min": 20,
+          "n": 33
+        },
+        "forward_m": {
+          "max": 4.290951419873482,
+          "mean": 3.293464315212948,
+          "min": 2.2244084553361043,
+          "n": 33
+        },
+        "max_abs_y_m": {
+          "max": 0.8660901888208431,
+          "mean": 0.5424175858683593,
+          "min": 0.355143315838424,
+          "n": 33
+        },
+        "max_segment_slip_m": {
+          "max": 0.06169107197177795,
+          "mean": 0.038006469463193304,
+          "min": 0.030052753718944364,
+          "n": 33
+        },
+        "recovery_s": {
+          "max": 1.354,
+          "mean": 0.47458823529411764,
+          "min": 0.2,
+          "n": 17
+        },
+        "slip_mps": {
+          "max": 0.10627733248126227,
+          "mean": 0.07571861359833987,
+          "min": 0.057272585893666114,
+          "n": 33
+        },
+        "survived_s": {
+          "max": 10.0,
+          "mean": 9.437636363636363,
+          "min": 6.87,
+          "n": 33
+        },
+        "vx_rmse_mps": {
+          "max": 0.6753767054513561,
+          "mean": 0.3007087953417418,
+          "min": 0.1676197060695294,
+          "n": 33
+        }
+      },
+      "training": {
+        "aggregate": {
+          "episode_wall_s": 53.02463290700234,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 111.93050523250807,
+          "steps": 45000,
+          "successes": 9
+        },
+        "attempts": 16,
+        "episode_wall_s": 933.7729819939932,
+        "episodes": 126,
+        "evaluation": "fixed/evaluation/result.json",
+        "identity": "7b493db8044272a3f496f0c6cbf8e8356aacf1528fb1d8629b2d37026ebfa646",
+        "journal_sha256": "342e46f86e2105315ab5618f419bf9ac8e870180e2c3a4bff7206f2bdadda00e",
+        "learning_wall_s": 143.83997671799898,
+        "params_sha256": "2fc06c811507aebf8b3463becf2d5e2783755a6d694ed164f55b902ba12df5af",
+        "remaining_cap": 8,
+        "revision": "baseline",
+        "simulated_attempts": 14,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "steps": 624298
+      }
+    },
+    "hl_cem": {
+      "failures": {
+        "distance": 12,
+        "incomplete_duration": 13,
+        "side_drift": 11,
+        "slip": 13,
+        "torso_tilt": 13
+      },
+      "gates": {
+        "cells": {
+          "0.65/+0": 0,
+          "0.65/+30": 0,
+          "0.65/-30": 0,
+          "0.85/+0": 3,
+          "0.85/+30": 2,
+          "0.85/-30": 3,
+          "1.05/+0": 3,
+          "1.05/+30": 0,
+          "1.05/-30": 3
+        },
+        "extra": {
+          "0.20": 0,
+          "0.40": 3
+        },
+        "full_pass": false,
+        "main": 14,
+        "main_pass": false,
+        "speed_pass": false
+      },
+      "holdout": {
+        "episode_wall_s": 138.75685168199198,
+        "episodes": 33,
+        "falls": 13,
+        "invalid": 0,
+        "score": 10.03372392740863,
+        "steps": 155721,
+        "successes": 17
+      },
+      "metrics": {
+        "alternations": {
+          "max": 34,
+          "mean": 31.575757575757574,
+          "min": 20,
+          "n": 33
+        },
+        "forward_m": {
+          "max": 4.290951419873482,
+          "mean": 3.293464315212948,
+          "min": 2.2244084553361043,
+          "n": 33
+        },
+        "max_abs_y_m": {
+          "max": 0.8660901888208431,
+          "mean": 0.5424175858683593,
+          "min": 0.355143315838424,
+          "n": 33
+        },
+        "max_segment_slip_m": {
+          "max": 0.06169107197177795,
+          "mean": 0.038006469463193304,
+          "min": 0.030052753718944364,
+          "n": 33
+        },
+        "recovery_s": {
+          "max": 1.354,
+          "mean": 0.47458823529411764,
+          "min": 0.2,
+          "n": 17
+        },
+        "slip_mps": {
+          "max": 0.10627733248126227,
+          "mean": 0.07571861359833987,
+          "min": 0.057272585893666114,
+          "n": 33
+        },
+        "survived_s": {
+          "max": 10.0,
+          "mean": 9.437636363636363,
+          "min": 6.87,
+          "n": 33
+        },
+        "vx_rmse_mps": {
+          "max": 0.6753767054513561,
+          "mean": 0.3007087953417418,
+          "min": 0.1676197060695294,
+          "n": 33
+        }
+      },
+      "pre_cem": {
+        "aggregate": {
+          "episode_wall_s": 48.05012962300043,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 111.09678232556342,
+          "steps": 45000,
+          "successes": 9
+        },
+        "candidate": {
+          "params": {
+            "contact_feedback": 0.22774731152315017,
+            "heading_feedback": -0.12068970909754421,
+            "heading_lane_gain": 0.19397667377307662,
+            "knee_lift_rad": 0.5531897439750793,
+            "lane_feedback": 0.6431888602733647,
+            "lateral_feedback": 0.31706066847950964,
+            "lean_rad": 0.06827466036548117,
+            "lift_hip_share": 0.21462653453321753,
+            "motor_kd_scale": 1.1240530691534625,
+            "motor_kp_scale": 0.891035451027569,
+            "pitch_rate_s": 0.03879548414944967,
+            "roll_rate_s": 0.06025110560272413,
+            "roll_width_rad": 0.027945113073208367,
+            "speed_feedback": 0.09774142335637592,
+            "stride_hz": 2.259393746588486,
+            "stride_rad_per_mps": 0.11206512321067204,
+            "support_roll_rad": 0.011405182750643743,
+            "swing_offset": -0.17053561362746855
+          },
+          "source": "# Meter the transition out of a verified stationary stance, then latch the walking reference.\ndef sense():\n    if left_n > 110.0 and right_n > 110.0 and abs(wx) < 0.11 and abs(wy) < 0.11:\n        m0 = min(0.24, m0 + dt)\n    else:\n        m0 = max(0.0, m0 - 1.8 * dt)\n    if t > 0.78 and m0 >= 0.19:\n        m1 = 1.0\n    if m1 > 0.0 or command > 0.0:\n        tmp_reference = clip(0.50 + 0.58 * (command_mps - 0.30), 0.39, 0.66)\n        if crouch < 0.53:\n            command = min(tmp_reference, speed + 0.22)\n        else:\n            command = tmp_reference\n"
+        },
+        "evaluation": "hl_cem/revisions/004/evaluation/result.json",
+        "identity": "f1035a0de0bb6eecd3abb38244d27f84ce480cba4396b53edc40db4181f158ad",
+        "params_sha256": "2fc06c811507aebf8b3463becf2d5e2783755a6d694ed164f55b902ba12df5af",
+        "revision": "004",
+        "source_sha256": "371b733821221066c87b888e54ded41232e18f96eb8dcaec94945159b09ab92c"
+      },
+      "training": {
+        "aggregate": {
+          "episode_wall_s": 53.02463290700234,
+          "episodes": 9,
+          "falls": 0,
+          "invalid": 0,
+          "score": 111.93050523250807,
+          "steps": 45000,
+          "successes": 9
+        },
+        "attempts": 24,
+        "episode_wall_s": 1263.8406155570037,
+        "episodes": 216,
+        "evaluation": "fixed/evaluation/result.json",
+        "identity": "7b493db8044272a3f496f0c6cbf8e8356aacf1528fb1d8629b2d37026ebfa646",
+        "journal_sha256": "1cb969153cbed491b04628290365a5af099d00fed48a2291c6fdad18b7787779",
+        "learning_wall_s": 201.11810126900036,
+        "params_sha256": "2fc06c811507aebf8b3463becf2d5e2783755a6d694ed164f55b902ba12df5af",
+        "remaining_cap": 0,
+        "revision": "baseline",
+        "simulated_attempts": 24,
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "steps": 948214
+      }
+    }
+  },
+  "evaluator_lock": "308c605260756dbccf097b7a5675567fd81630469fb215931b8fb149525bc438",
+  "freeze_sha256": "b4b7aad0358b2852d5fdaab7ba56242e656c93e249abbd95e680d8d571d840f1",
+  "generation_cost": "agent service cost and tokens unknown",
+  "holdout_sha256": "d14fef17ae40211586e2a3ee46cb2df91041fb1e47f664f547ec12e4ffa2249c",
+  "holdout_wall_s": 56.398680588998104,
+  "nominal": {
+    "absolute_errors": {
+      "v1_forward": 0.0,
+      "v1_lateral": 0.0,
+      "v2_forward": 0.0,
+      "v2_lateral": 0.0
+    },
+    "fixed_v2_slip_mps": 0.05788787473464108,
+    "matches": true,
+    "published_forward_m": 3.0247242752635914
+  },
+  "paired": {
+    "cem_vs_hl": {
+      "losses": 11,
+      "ties": 0,
+      "wins": 22
+    },
+    "cem_vs_hl_cem": {
+      "losses": 11,
+      "ties": 0,
+      "wins": 22
+    },
+    "fixed_vs_cem": {
+      "losses": 22,
+      "ties": 0,
+      "wins": 11
+    },
+    "fixed_vs_hl": {
+      "losses": 0,
+      "ties": 33,
+      "wins": 0
+    },
+    "fixed_vs_hl_cem": {
+      "losses": 0,
+      "ties": 33,
+      "wins": 0
+    },
+    "hl_vs_hl_cem": {
+      "losses": 0,
+      "ties": 33,
+      "wins": 0
+    }
+  },
+  "rollback_replays": {
+    "repeat-hl_cem-001": {
+      "best_sha256_after": "2402b28889fb9a0ed87654382d74fd3e3b7c9b061cafc97bc64b07ad94976824",
+      "best_sha256_before": "2402b28889fb9a0ed87654382d74fd3e3b7c9b061cafc97bc64b07ad94976824",
+      "best_unchanged": true,
+      "repeat_cost_s": 12.554920379000578,
+      "repeat_episodes": 9,
+      "repeat_steps": 44901,
+      "revision": "hl_cem/revisions/001",
+      "same_deterministic_metrics": true,
+      "same_trajectory_hashes": true
+    }
+  },
+  "shared_baseline": {
+    "episode_wall_s": 53.02463290700234,
+    "episodes": 9,
+    "falls": 0,
+    "invalid": 0,
+    "score": 111.93050523250807,
+    "steps": 45000,
+    "successes": 9
+  },
+  "trace_bytes": 4297868571,
+  "trace_count": 673
+}

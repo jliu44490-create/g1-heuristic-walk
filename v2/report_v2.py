@@ -5,7 +5,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import mean
 
-from integrity import atomic, digest, encoded, file_hash, read, verify
+from integrity import PROTOCOL, atomic, digest, encoded, file_hash, read, verify
 
 METRICS = ("success", "fell", "invalid", "survived_s", "steps", "forward_m", "lateral_m",
            "max_abs_y_m", "alternations", "slip_mps", "max_segment_slip_m", "vx_rmse_mps", "recovery_s",
@@ -35,7 +35,7 @@ def flatten(arm, row):
 
 def csv_file(path, rows):
     with path.open("x", newline="") as stream:
-        out = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        out = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
         out.writeheader()
         out.writerows(rows)
 
@@ -51,6 +51,21 @@ def trace_entries(result_path, rows, index, root, audit):
         index[str(path.relative_to(root))] = dict(bytes=path.stat().st_size, sha256=expected)
 
 
+def verify_episode(row, protocol):
+    case, metrics = row["scenario"], row["metrics"]
+    steps = metrics["steps"]
+    start = case["push_start_step"]
+    planned = max(0, min(steps-start, case["push_duration_steps"])) if case["push_y_n"] else 0
+    if metrics["pushed_steps"] != planned:
+        raise ValueError(f"push duration differs from schedule: {case['id']}")
+    if metrics["verified_contacts"]:
+        actual = (metrics["friction_obs_min"], metrics["friction_obs_max"])
+        if any(abs(x-case["friction"]) > 1e-12 for x in actual):
+            raise ValueError(f"physical friction differs from schedule: {case['id']}")
+    if abs(metrics["survived_s"] - steps*protocol["physics"]["timestep_s"]) > 1e-8:
+        raise ValueError(f"inconsistent elapsed time: {case['id']}")
+
+
 def run(a):
     root = a.archive.resolve()
     train, holdout = root/"live", root/"holdout"
@@ -59,11 +74,15 @@ def run(a):
     lock = verify(frozen["lock"])
     holdout_path = holdout/"result.json"
     result = read(holdout_path)
-    if result["freeze_sha256"] != file_hash(freeze_path):
+    started = read(holdout/"started.json")
+    if (result["freeze_sha256"] != file_hash(freeze_path)
+            or started["freeze_sha256"] != result["freeze_sha256"]
+            or started["expected"] != 132 or result["lock"] != frozen["lock"]):
         raise ValueError("holdout does not match frozen candidates")
     if file_hash(root/"evaluator-private.json") != lock["holdout_private_sha256"]:
         raise ValueError("private registration digest mismatch")
     a.output.mkdir(parents=True, exist_ok=False)
+    protocol = read(PROTOCOL)
     trajectories = {}
     summary = dict(evaluator_lock=frozen["lock"], freeze_sha256=file_hash(freeze_path),
                    holdout_sha256=file_hash(holdout_path), holdout_wall_s=result["evaluation_wall_s"],
@@ -78,6 +97,8 @@ def run(a):
         episodes = blind["rows"]
         if len(episodes) != 33 or len({x["scenario"]["id"] for x in episodes}) != 33:
             raise ValueError(f"holdout has missing/duplicate rows: {arm}")
+        for row in episodes:
+            verify_episode(row, protocol)
         trace_entries(holdout_path, episodes, trajectories, root, a.audit)
         flat.extend(flatten(arm, row) for row in episodes)
         rows = []

@@ -1,0 +1,2159 @@
+{
+  "cem_vs_hl": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 32.96812110349143
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.74091302430089
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 29.372436967949962
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.09058146913018
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 35.58924800147029
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.771513728360063
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 32.949179019549504
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 131.045144656284
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 27.983760670752957
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.2576690975060956
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.0228392412125373
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.2815516722714477
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 0.6634078444820517
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -131.6563080203666
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": -6.728250488694037
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.3855100144526205
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.370458544655321
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.4173911683373746
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -134.58589054285298
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -117.05948625160566
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -133.2827331552719
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -3.1960704118543184
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -2.0649548740922903
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -3.2206188810328094
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -106.77950046366902
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -109.51389571666253
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -108.778876697328
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 1.122212616539339
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.7686710105672789
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 1.268305618562061
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.6725182125097433
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.8008912290759298
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.305727198785604
+      }
+    },
+    "losses": 11,
+    "ties": 0,
+    "wins": 22
+  },
+  "cem_vs_hl_cem": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 32.96812110349143
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.74091302430089
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 29.372436967949962
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.09058146913018
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 35.58924800147029
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 31.771513728360063
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 32.949179019549504
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 131.045144656284
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 27.983760670752957
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.2576690975060956
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.0228392412125373
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.2815516722714477
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 0.6634078444820517
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -131.6563080203666
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": -6.728250488694037
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.3855100144526205
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.370458544655321
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.4173911683373746
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -134.58589054285298
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -117.05948625160566
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -133.2827331552719
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -3.1960704118543184
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -2.0649548740922903
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": -3.2206188810328094
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -106.77950046366902
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -109.51389571666253
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -108.778876697328
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 1.122212616539339
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.7686710105672789
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 1.268305618562061
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.6725182125097433
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.8008912290759298
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [],
+        "score_delta": 1.305727198785604
+      }
+    },
+    "losses": 11,
+    "ties": 0,
+    "wins": 22
+  },
+  "fixed_vs_cem": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -32.96812110349143
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -31.74091302430089
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -29.372436967949962
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -31.09058146913018
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -35.58924800147029
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -31.771513728360063
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -32.949179019549504
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -131.045144656284
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "slip"
+        ],
+        "score_delta": -27.983760670752957
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.2576690975060956
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.0228392412125373
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.2815516722714477
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -0.6634078444820517
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 131.6563080203666
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 6.728250488694037
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.3855100144526205
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.370458544655321
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.4173911683373746
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 134.58589054285298
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 117.05948625160566
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 133.2827331552719
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 3.1960704118543184
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 2.0649548740922903
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 1,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 3.2206188810328094
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 106.77950046366902
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 109.51389571666253
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [],
+        "outcome": 1,
+        "right_failures": [
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 108.778876697328
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": -1.122212616539339
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": -0.7686710105672789
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": -1,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": -1.268305618562061
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.6725182125097433
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.8008912290759298
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": -1,
+        "right_failures": [],
+        "score_delta": -1.305727198785604
+      }
+    },
+    "losses": 22,
+    "ties": 0,
+    "wins": 11
+  },
+  "fixed_vs_hl": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      }
+    },
+    "losses": 0,
+    "ties": 33,
+    "wins": 0
+  },
+  "fixed_vs_hl_cem": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      }
+    },
+    "losses": 0,
+    "ties": 33,
+    "wins": 0
+  },
+  "hl_vs_hl_cem": {
+    "cases": {
+      "M0.65-y+00-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+00-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.65-y-30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip"
+        ],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M0.85-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+00-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s1": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s2": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "distance",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y+30-s3": {
+        "left_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "torso_tilt",
+          "incomplete_duration",
+          "slip",
+          "side_drift"
+        ],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "M1.05-y-30-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.20-s1": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s2": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.20-s3": {
+        "left_failures": [
+          "distance"
+        ],
+        "outcome": 0,
+        "right_failures": [
+          "distance"
+        ],
+        "score_delta": 0.0
+      },
+      "X0.40-s1": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s2": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      },
+      "X0.40-s3": {
+        "left_failures": [],
+        "outcome": 0,
+        "right_failures": [],
+        "score_delta": 0.0
+      }
+    },
+    "losses": 0,
+    "ties": 33,
+    "wins": 0
+  }
+}
