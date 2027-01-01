@@ -2,6 +2,25 @@
 
 原生 MuJoCo 3.10.0、浮动基座 Unitree G1 29 DoF、关节 PD 力矩。V2 增加了受限程序编辑、逐代训练、训练选优、四组对照和一次冻结留出评测。V1 发布版本是 `cef4822be0c8361c7770fe3516e7aef65fe83660`。V2 独立工作树和分支只增加 `v2/`，原模型、控制器和 V1 命令沿用发布版。冻结评测提交是 `14e33207118a5582a34de4c0c60a9de816b37923`。
 
+## 实验演示影片
+
+- [四组同步留出对照（1:01）](videos/g1-v2-holdout.mp4)使用三个留出场景。`M0.85-y+00-s1` 无推扰且四组都通过。`M0.65-y-30-s2` 中 CEM-only 通过、其余组因躯干超过倾角阈值早停。`M0.85-y+30-s2` 中结果相反。每组使用同一初态、追踪镜头和时间轴，早停时画面停在最后记录的物理状态。实时栏显示世界 +X 速度、2 ms 积分步数和已确认的左右交替落脚。评分在回合结束后显示。片尾汇总全部 132 个留出回合。纯程序组与组合组均保留 V1，和 Fixed 的逐例成绩相同。四组均未达到主集和速度外推门槛。
+- [纯程序组学习过程（2:53）](videos/g1-v2-learning.mp4)取自 `live/hl/revisions/001`、`002`、`003`、`008`、`015`、`016`。每章展示提交时的反馈、日志记录的理由、`change.diff` 原文节选、相应训练回放、单例评分、九例训练评分及选优回执。前四章回放 `T1-y+20`，后两章回放 `T3-y+20`。六个候选均被拒绝，下一次提交仍可用其反馈。完整实验见[结果报告](RESULTS.md)。两部影片均为英文字幕、无音轨的仿真实录，范围限于归档中的 G1 平地实验。
+
+### 从冻结归档重新生成影片
+
+在仓库根目录执行。依赖为 Python 3.11、MuJoCo 3.10.0、NumPy 2.4.6、Pillow 11.3.0、EGL、DejaVu Sans 字体和带 `libx264` 的 FFmpeg（已用 4.4.2 验证）。启动前激活 `unitree_sim_env` 或使用配置好的环境中的 Python，将 `archive` 设置为只读外部归档 `g1-hl-v2-item8-20270101` 的实际路径。
+
+```bash
+conda activate unitree_sim_env
+archive=../g1-hl-v2-item8-20270101
+out=$(mktemp -d)
+MUJOCO_GL=egl python -B v2/make_demo_videos.py --archive "$archive" --verify-only
+MUJOCO_GL=egl python -B v2/make_demo_videos.py --archive "$archive" --output "$out"
+```
+
+[来源清单](videos/demo-sources.json)记录影片与归档文件的 SHA-256、逐片段的播放和仿真时间、案例和指标，以及源码 diff 的行号。它使用相对于归档或仓库根目录的路径。完整的 NPZ、逐例结果和 live 修订日志保存在外部归档中，仓库提供冻结汇总和校验所需的公开证据。缺少依赖档案时，生成脚本会报告缺失文件。脚本读取已保存的 `qpos`、`qvel` 和时间，通过 `replay_v2.py` 调用 MuJoCo 计算画面，无需训练、执行评测或积分新轨迹。跨 GPU、驱动和 FFmpeg 版本生成的画面或 MP4 哈希可能不同。
+
 ## 运行
 
 在当前仓库根目录执行。复跑命令使用新的归档目录。固定依赖为 Python 3.11.15、MuJoCo 3.10.0、NumPy 2.4.6、SciPy 1.15.3。回放视频使用 EGL 和 ffmpeg。

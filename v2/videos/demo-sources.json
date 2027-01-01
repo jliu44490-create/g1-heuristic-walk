@@ -1,0 +1,2462 @@
+{
+  "archive_files_sha256": {
+    "holdout/cem__M0.65-y-30-s2.npz": "4634c5b8fd018e095ab9121104c6310b03c7324e82e0c94c1909a3339f9145d5",
+    "holdout/cem__M0.85-y+00-s1.npz": "3f7e81d5dae5a89bf0eea1ec86e85d8a15515dfe5dda6f96892283321ed497c5",
+    "holdout/cem__M0.85-y+30-s2.npz": "6ef2bcde9869595c5726fce13a49fc6ad2023de7622f7ef8d80c84e5210b4a15",
+    "holdout/fixed__M0.65-y-30-s2.npz": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+    "holdout/fixed__M0.85-y+00-s1.npz": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+    "holdout/fixed__M0.85-y+30-s2.npz": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+    "holdout/hl__M0.65-y-30-s2.npz": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+    "holdout/hl__M0.85-y+00-s1.npz": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+    "holdout/hl__M0.85-y+30-s2.npz": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+    "holdout/hl_cem__M0.65-y-30-s2.npz": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+    "holdout/hl_cem__M0.85-y+00-s1.npz": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+    "holdout/hl_cem__M0.85-y+30-s2.npz": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+    "holdout/result.json": "d14fef17ae40211586e2a3ee46cb2df91041fb1e47f664f547ec12e4ffa2249c",
+    "live/fixed/evaluation/result.json": "89f7dabd7ad261053c79ef70a2275b51c923cc9733199a0c52f1f634b449dcbe",
+    "live/fixed/evaluation/train__T1-y+20.npz": "f9e423095c93a3eed47c64563875ce8e781f800ec46ef5b0de596470edea5703",
+    "live/fixed/evaluation/train__T1-y-20.npz": "13a9d281715c92f444df705d0fd1124136574ec2d6fdafbaeef7f00d31cb50fe",
+    "live/frozen.json": "b4b7aad0358b2852d5fdaab7ba56242e656c93e249abbd95e680d8d571d840f1",
+    "live/hl/revisions/001/change.diff": "b9aef62d15d1940f97c27a9974137468157cb7e7c3301a45123736dbbc78edbd",
+    "live/hl/revisions/001/context.json": "5f0cdda3069b6e53f04038f2e3c8652d62fa782e574364810c8cc1e6ed62d154",
+    "live/hl/revisions/001/evaluation/result.json": "e61952986165c198c4bf01bd000f266656df0905cd9c22e1d88f5a59574a1acd",
+    "live/hl/revisions/001/evaluation/train__T1-y+20.npz": "f82cdd006c90038d0a7fdaaf7ff318985a81a7209507961d70c50bd6c652083d",
+    "live/hl/revisions/001/evaluation/train__T1-y-20.npz": "a699d9996e50d4069802e1bf39e48e8c880287cbc667d79ca1c4622361713d47",
+    "live/hl/revisions/001/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/001/proposal.json": "675d8b64af5e2b13bc4517dec6f5bce610dd655a97489b42d46b4adcd99c0baf",
+    "live/hl/revisions/001/record.json": "1ff70ef298c18f75727319d8fa5546e132125d75b06c5c25be08ce0010c3e6b1",
+    "live/hl/revisions/001/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/001/source.dsl": "8e0550ef3c25a9765aea151f2daddf07344719a6b512bae577c1744b8007e8d9",
+    "live/hl/revisions/002/change.diff": "f57027d9a6a2ccef79b857d73b3b6f1d74ba7eea6eba7022e21933dab5a04ea4",
+    "live/hl/revisions/002/context.json": "1a66d3061a10f01873cdc49d31ef599e0a2329cfe7a6f223cdf6bd75a5db6063",
+    "live/hl/revisions/002/evaluation/result.json": "1a8dccb91ebd1d86dc3ea491037061070abe8eb61dc0ccfa0a8b5813658e30ad",
+    "live/hl/revisions/002/evaluation/train__T1-y+20.npz": "5b17c6868024e7c155f2d8df1d6f5e9b4a4385ee0330ecf96ae6a5a9a0bf68c4",
+    "live/hl/revisions/002/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/002/proposal.json": "2616d8c58c1f907a63cb61d14b8ca081355642d70d5f9253442a83458dd89160",
+    "live/hl/revisions/002/record.json": "19e049b56dea4094948d7a667cd6103aff2c2c4ea7201524d5cfd27a2dcb80d6",
+    "live/hl/revisions/002/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/002/source.dsl": "b579537ed93d44a9792b35c63ed44a32237940551b126c6addc68efbd6c65213",
+    "live/hl/revisions/003/change.diff": "ac5b50a9a09b84a27c42aea2e111a4b6ffd8227a206fd0ed647079f042ff3a7e",
+    "live/hl/revisions/003/context.json": "2dc5f1c2460217be03370ef4ef8fc648632e9c3e0d5a62995e7b10006165aee9",
+    "live/hl/revisions/003/evaluation/result.json": "3cd20c699e71d4ed1f97250d2cdf3cff0439dbe0156bb60fff9b5a44a7f27375",
+    "live/hl/revisions/003/evaluation/train__T1-y+20.npz": "5abe80b76304231d3d1f02eb254e0f5f6f3594dfbda7e9c5ccc6d0fd8f79b50f",
+    "live/hl/revisions/003/evaluation/train__T3-y+00.npz": "aeee688e835d18fbe264b726f1b8032611b713c2f926a34c0266f8ab816efeb5",
+    "live/hl/revisions/003/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/003/proposal.json": "ab8868fa7543a01597f7de82bfc40af66e7a4f0cdf0a5acd2832d15f7e56a0d3",
+    "live/hl/revisions/003/record.json": "f1537d860b119bb694190852bcf28c01ea235d20ff8e45e02b9369d128d311c8",
+    "live/hl/revisions/003/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/003/source.dsl": "ab55d97d6b1fe0037177c0b8da68b83ff82dce8061fcb1a9d483e6b88e49776b",
+    "live/hl/revisions/004/proposal.json": "4b9a56c92d57169702a63dbd8bcf493a4f27cb682f0ac9d8bcf41466f86e9ab9",
+    "live/hl/revisions/007/evaluation/result.json": "f50625fde6d874dbd0f131a0ba1bfcb3cb4dee4f1406e677cfd8104ebe25c94e",
+    "live/hl/revisions/007/evaluation/train__T1-y+20.npz": "e9c6ce720b9dce47cfc7cd9e9a6d35bd0deb0db399bc539a9bb0a8cc2f07a04e",
+    "live/hl/revisions/008/change.diff": "5e792a53b515c0e4cfc7135981d887ca8c73c046ec8ae5c91da0aa6e5a479538",
+    "live/hl/revisions/008/context.json": "8f1c6fddbf9ee2e6fda3f52accceaf28bea9ba92a8e6cdb078704f238fa27613",
+    "live/hl/revisions/008/evaluation/result.json": "030b3a8553c62a3fb8b8114fbaea055b433cfdcb91d0253a393acd790f0104b6",
+    "live/hl/revisions/008/evaluation/train__T1-y+20.npz": "e6567a70c32186a47c055a5cd5be26c8263e93dc8fc04ec6b8d4903cbab6a90a",
+    "live/hl/revisions/008/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/008/proposal.json": "46e9031157e7258c1a746a630b791fee0c413f9a8ebc85133c663a9ee80b0c6f",
+    "live/hl/revisions/008/record.json": "bcfad393860faa778edb94d8876e6c2ddabeb06a9e7b12cfa43dc24ace49d25d",
+    "live/hl/revisions/008/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/008/source.dsl": "371b733821221066c87b888e54ded41232e18f96eb8dcaec94945159b09ab92c",
+    "live/hl/revisions/009/proposal.json": "eb9adf0b9a60043f4e9d860f56948c0eefb69970a717655b39ee86eff519eaba",
+    "live/hl/revisions/010/evaluation/result.json": "4f15b655970fe17e379acc70d859bac68d9800369a2f3d929dbb59c7257dd81c",
+    "live/hl/revisions/010/evaluation/train__T3-y+20.npz": "89e1e1f65186444e0682c0482c6e82133b1d9e1aa1527d09b4bdd6c2c1221b45",
+    "live/hl/revisions/013/evaluation/result.json": "53dc3f39c9922c13bc23093aefec7972b1619981f6aed91c264d5527c27b9e5b",
+    "live/hl/revisions/013/evaluation/train__T3-y+20.npz": "f94737ec60fa106fb0af1dec3469f1aba15df9d37a3860f6b1bbbea5ab6e5c7e",
+    "live/hl/revisions/014/proposal.json": "8b3025ff2c53d96efcb1976204aca0e057217198945713cba00d303628e17e2e",
+    "live/hl/revisions/014/record.json": "497caa506adc2460588fee550d237eef54358b94bf90645eba75ad1bf577fa30",
+    "live/hl/revisions/015/change.diff": "5743b7a789c84cce218f3e67a8d6cd59d976a4ebdf7db7d58719caae0880387d",
+    "live/hl/revisions/015/context.json": "bdbd7dbcd772b89983d0902c18e1188fa94b7e79fcde1f1678716dded48699a0",
+    "live/hl/revisions/015/evaluation/result.json": "95a6a8131641f98894e62d841016e215ac15690c6d946e957195e469c1dc1cb8",
+    "live/hl/revisions/015/evaluation/train__T3-y+20.npz": "39e6f57b689bb8daf5768a288e107698c504477cbb2c8d7702968163a0d3c799",
+    "live/hl/revisions/015/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/015/proposal.json": "7aabff8f83e1214608452efd7b4f66c5a14da3666c6068dd73785673cb57148a",
+    "live/hl/revisions/015/record.json": "72c8fa106997e1e2a81be6046d49ed36d3d5e1bb5063bebac59c494600a791a0",
+    "live/hl/revisions/015/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/015/source.dsl": "c6841d8daf8ebc8b3bb60d0101eeef05cf5edc6936f453e54f712b151b791fea",
+    "live/hl/revisions/016/change.diff": "fd470897a6f28ef6e07ee140219f71203dba1f0c919be8c3890939119121d19b",
+    "live/hl/revisions/016/context.json": "7005416443bd9283f774ada4bbf3756afd4c5c81fba44d3133176aa7f65bb09f",
+    "live/hl/revisions/016/evaluation/result.json": "946afe7f2abccf1e8fc781b49a1e2fa868e9d6e83abdc6679ae4a820e18857a1",
+    "live/hl/revisions/016/evaluation/train__T3-y+20.npz": "b1f5267c79c332e413f7092c3dc8a618e1ca0708aa34aa047d4e2705137cf295",
+    "live/hl/revisions/016/parent.dsl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "live/hl/revisions/016/proposal.json": "9545d42cd8541c387b1d0e26eb2b445f115eff33b1741c48b33c88029ad961bd",
+    "live/hl/revisions/016/record.json": "c76c1c3e1be389532aa622b550794435ba1c9412c9112b4a80eb54c230067392",
+    "live/hl/revisions/016/selection_receipt.json": "251b01a5bdc83e7f9624e04bb530dbba71d9d316cee6d4e0593bc7cda82da301",
+    "live/hl/revisions/016/source.dsl": "e0b5db477840dbf79ce5ba163927516f6a4775869c48edaa6aa1bc11baf41ef1"
+  },
+  "archive_id": "g1-hl-v2-item8-20270101",
+  "films": {
+    "g1-v2-holdout.mp4": {
+      "bytes": 9210775,
+      "duration_s": 61,
+      "segments": [
+        {
+          "kind": "opening",
+          "still_at_archive_s": 5,
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              10.0
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": null,
+              "alternations": 34,
+              "failure_time_s": null,
+              "failures": [],
+              "fell": false,
+              "forward_m": 3.08141496738257,
+              "invalid": false,
+              "lateral_m": 0.4581913106405829,
+              "max_abs_y_m": 0.48107995644260704,
+              "score": 111.85629071118284,
+              "slip_mps": 0.06424534192352616,
+              "steps": 5000,
+              "success": true,
+              "survived_s": 10.0,
+              "vx_rmse_mps": 0.17469384624683024
+            },
+            "path": "holdout/fixed__M0.85-y+00-s1.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "M0.85-y+00-s1",
+              "initial": {
+                "rpy_deg": [
+                  0.3150765453004414,
+                  0.3421960228872828,
+                  0.0
+                ],
+                "velocity": [
+                  0.0022585364705448793,
+                  0.00788391832440824,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 2000,
+              "push_y_n": 0
+            },
+            "sha256": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+            "terminal_world_vx_mps": 0.5264755562691926
+          },
+          "video_end_s_exclusive": 8,
+          "video_start_s": 0
+        },
+        {
+          "arms": {
+            "cem": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": null,
+                "alternations": 36,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.1450639484333855,
+                "invalid": false,
+                "lateral_m": -0.0923458426981175,
+                "max_abs_y_m": 0.25270180312824947,
+                "score": 113.11395980868893,
+                "slip_mps": 0.0745797391072455,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.1786239248574792
+              },
+              "path": "holdout/cem__M0.85-y+00-s1.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+00-s1",
+                "initial": {
+                  "rpy_deg": [
+                    0.3150765453004414,
+                    0.3421960228872828,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.0022585364705448793,
+                    0.00788391832440824,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 0
+              },
+              "sha256": "3f7e81d5dae5a89bf0eea1ec86e85d8a15515dfe5dda6f96892283321ed497c5",
+              "terminal_display_from_s": 18.0,
+              "terminal_world_vx_mps": 0.5959007392912837
+            },
+            "fixed": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": null,
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.08141496738257,
+                "invalid": false,
+                "lateral_m": 0.4581913106405829,
+                "max_abs_y_m": 0.48107995644260704,
+                "score": 111.85629071118284,
+                "slip_mps": 0.06424534192352616,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.17469384624683024
+              },
+              "path": "holdout/fixed__M0.85-y+00-s1.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+00-s1",
+                "initial": {
+                  "rpy_deg": [
+                    0.3150765453004414,
+                    0.3421960228872828,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.0022585364705448793,
+                    0.00788391832440824,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 0
+              },
+              "sha256": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+              "terminal_display_from_s": 18.0,
+              "terminal_world_vx_mps": 0.5264755562691926
+            },
+            "hl": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": null,
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.08141496738257,
+                "invalid": false,
+                "lateral_m": 0.4581913106405829,
+                "max_abs_y_m": 0.48107995644260704,
+                "score": 111.85629071118284,
+                "slip_mps": 0.06424534192352616,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.17469384624683024
+              },
+              "path": "holdout/hl__M0.85-y+00-s1.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+00-s1",
+                "initial": {
+                  "rpy_deg": [
+                    0.3150765453004414,
+                    0.3421960228872828,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.0022585364705448793,
+                    0.00788391832440824,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 0
+              },
+              "sha256": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+              "terminal_display_from_s": 18.0,
+              "terminal_world_vx_mps": 0.5264755562691926
+            },
+            "hl_cem": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": null,
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.08141496738257,
+                "invalid": false,
+                "lateral_m": 0.4581913106405829,
+                "max_abs_y_m": 0.48107995644260704,
+                "score": 111.85629071118284,
+                "slip_mps": 0.06424534192352616,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.17469384624683024
+              },
+              "path": "holdout/hl_cem__M0.85-y+00-s1.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+00-s1",
+                "initial": {
+                  "rpy_deg": [
+                    0.3150765453004414,
+                    0.3421960228872828,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.0022585364705448793,
+                    0.00788391832440824,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 0
+              },
+              "sha256": "7c0a4e8c0f9b3bab8b95a02888074e1eb5cf9a326d12a526cafded92b0f87a0a",
+              "terminal_display_from_s": 18.0,
+              "terminal_world_vx_mps": 0.5264755562691926
+            }
+          },
+          "case": "M0.85-y+00-s1",
+          "kind": "matched_holdout_replay",
+          "metrics_source": "holdout/result.json",
+          "published_cross_check": "v2/evidence/holdout.csv",
+          "selection_rationale": "All four pass at nominal friction without a push.",
+          "video_end_s_exclusive": 21,
+          "video_start_s": 8
+        },
+        {
+          "arms": {
+            "cem": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 36,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.1468980022443374,
+                "invalid": false,
+                "lateral_m": 0.11812801035111017,
+                "max_abs_y_m": 0.20658728073985544,
+                "score": 113.37102168595678,
+                "slip_mps": 0.07928914872494287,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.17566213324124724
+              },
+              "path": "holdout/cem__M0.65-y-30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.65,
+                "id": "M0.65-y-30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": -30
+              },
+              "sha256": "4634c5b8fd018e095ab9121104c6310b03c7324e82e0c94c1909a3339f9145d5",
+              "terminal_display_from_s": 31.0,
+              "terminal_world_vx_mps": 0.4752906774206897
+            },
+            "fixed": {
+              "archive_time_s": [
+                0,
+                9.298
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 31,
+                "failure_time_s": 9.298,
+                "failures": [
+                  "torso_tilt",
+                  "incomplete_duration",
+                  "distance",
+                  "slip"
+                ],
+                "fell": true,
+                "forward_m": 3.975095536201666,
+                "invalid": false,
+                "lateral_m": 0.43199207040040366,
+                "max_abs_y_m": 0.5859444086524919,
+                "score": -17.674122970327222,
+                "slip_mps": 0.09451758777763941,
+                "steps": 4649,
+                "success": false,
+                "survived_s": 9.298,
+                "vx_rmse_mps": 0.487310134481046
+              },
+              "path": "holdout/fixed__M0.65-y-30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.65,
+                "id": "M0.65-y-30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": -30
+              },
+              "sha256": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+              "terminal_display_from_s": 30.32,
+              "terminal_world_vx_mps": 1.6580683666317082
+            },
+            "hl": {
+              "archive_time_s": [
+                0,
+                9.298
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 31,
+                "failure_time_s": 9.298,
+                "failures": [
+                  "torso_tilt",
+                  "incomplete_duration",
+                  "distance",
+                  "slip"
+                ],
+                "fell": true,
+                "forward_m": 3.975095536201666,
+                "invalid": false,
+                "lateral_m": 0.43199207040040366,
+                "max_abs_y_m": 0.5859444086524919,
+                "score": -17.674122970327222,
+                "slip_mps": 0.09451758777763941,
+                "steps": 4649,
+                "success": false,
+                "survived_s": 9.298,
+                "vx_rmse_mps": 0.487310134481046
+              },
+              "path": "holdout/hl__M0.65-y-30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.65,
+                "id": "M0.65-y-30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": -30
+              },
+              "sha256": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+              "terminal_display_from_s": 30.32,
+              "terminal_world_vx_mps": 1.6580683666317082
+            },
+            "hl_cem": {
+              "archive_time_s": [
+                0,
+                9.298
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 31,
+                "failure_time_s": 9.298,
+                "failures": [
+                  "torso_tilt",
+                  "incomplete_duration",
+                  "distance",
+                  "slip"
+                ],
+                "fell": true,
+                "forward_m": 3.975095536201666,
+                "invalid": false,
+                "lateral_m": 0.43199207040040366,
+                "max_abs_y_m": 0.5859444086524919,
+                "score": -17.674122970327222,
+                "slip_mps": 0.09451758777763941,
+                "steps": 4649,
+                "success": false,
+                "survived_s": 9.298,
+                "vx_rmse_mps": 0.487310134481046
+              },
+              "path": "holdout/hl_cem__M0.65-y-30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.65,
+                "id": "M0.65-y-30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": -30
+              },
+              "sha256": "897d42602d76d3a7d8d50833e9b67adbd77abc6595410248db86b6769aebf943",
+              "terminal_display_from_s": 30.32,
+              "terminal_world_vx_mps": 1.6580683666317082
+            }
+          },
+          "case": "M0.65-y-30-s2",
+          "kind": "matched_holdout_replay",
+          "metrics_source": "holdout/result.json",
+          "published_cross_check": "v2/evidence/holdout.csv",
+          "selection_rationale": "CEM-only passes while the three V1 policies reach the tilt limit.",
+          "video_end_s_exclusive": 34,
+          "video_start_s": 21
+        },
+        {
+          "arms": {
+            "cem": {
+              "archive_time_s": [
+                0,
+                8.684000000000001
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 30,
+                "failure_time_s": 8.684000000000001,
+                "failures": [
+                  "torso_tilt",
+                  "incomplete_duration",
+                  "distance",
+                  "slip",
+                  "side_drift"
+                ],
+                "fell": true,
+                "forward_m": 3.968538886354814,
+                "invalid": false,
+                "lateral_m": -0.7326993923822451,
+                "max_abs_y_m": 0.7326993923822451,
+                "score": -20.506835996435132,
+                "slip_mps": 0.10846445502695837,
+                "steps": 4342,
+                "success": false,
+                "survived_s": 8.684000000000001,
+                "vx_rmse_mps": 0.5157370210043646
+              },
+              "path": "holdout/cem__M0.85-y+30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 30
+              },
+              "sha256": "6ef2bcde9869595c5726fce13a49fc6ad2023de7622f7ef8d80c84e5210b4a15",
+              "terminal_display_from_s": 42.72,
+              "terminal_world_vx_mps": 2.1075865624595314
+            },
+            "fixed": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.122250357715987,
+                "invalid": false,
+                "lateral_m": 0.3216943900355003,
+                "max_abs_y_m": 0.5145614446740548,
+                "score": 111.14947202393147,
+                "slip_mps": 0.06500579575821286,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.19803011279525726
+              },
+              "path": "holdout/fixed__M0.85-y+30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 30
+              },
+              "sha256": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+              "terminal_display_from_s": 44.0,
+              "terminal_world_vx_mps": 1.197750234740823
+            },
+            "hl": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.122250357715987,
+                "invalid": false,
+                "lateral_m": 0.3216943900355003,
+                "max_abs_y_m": 0.5145614446740548,
+                "score": 111.14947202393147,
+                "slip_mps": 0.06500579575821286,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.19803011279525726
+              },
+              "path": "holdout/hl__M0.85-y+30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 30
+              },
+              "sha256": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+              "terminal_display_from_s": 44.0,
+              "terminal_world_vx_mps": 1.197750234740823
+            },
+            "hl_cem": {
+              "archive_time_s": [
+                0,
+                10.0
+              ],
+              "episode_metrics": {
+                "actual_push_range_steps": [
+                  2000,
+                  2050
+                ],
+                "alternations": 34,
+                "failure_time_s": null,
+                "failures": [],
+                "fell": false,
+                "forward_m": 3.122250357715987,
+                "invalid": false,
+                "lateral_m": 0.3216943900355003,
+                "max_abs_y_m": 0.5145614446740548,
+                "score": 111.14947202393147,
+                "slip_mps": 0.06500579575821286,
+                "steps": 5000,
+                "success": true,
+                "survived_s": 10.0,
+                "vx_rmse_mps": 0.19803011279525726
+              },
+              "path": "holdout/hl_cem__M0.85-y+30-s2.npz",
+              "scenario": {
+                "command_mps": 0.3,
+                "friction": 0.85,
+                "id": "M0.85-y+30-s2",
+                "initial": {
+                  "rpy_deg": [
+                    -0.24032770275686047,
+                    0.4100812525040773,
+                    0.0
+                  ],
+                  "velocity": [
+                    0.014614700140899172,
+                    0.0017418918693749355,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                  ]
+                },
+                "push_duration_steps": 50,
+                "push_start_step": 2000,
+                "push_y_n": 30
+              },
+              "sha256": "7f6937db599b1d013aad743d0eb984d91f1a509ba9042bc7972ba1ce8651375c",
+              "terminal_display_from_s": 44.0,
+              "terminal_world_vx_mps": 1.197750234740823
+            }
+          },
+          "case": "M0.85-y+30-s2",
+          "kind": "matched_holdout_replay",
+          "metrics_source": "holdout/result.json",
+          "published_cross_check": "v2/evidence/holdout.csv",
+          "selection_rationale": "The three V1 policies pass while CEM-only reaches the tilt limit.",
+          "video_end_s_exclusive": 47,
+          "video_start_s": 34
+        },
+        {
+          "archive_sources": [
+            "holdout/result.json",
+            "live/frozen.json"
+          ],
+          "episodes": 132,
+          "kind": "full_holdout_results",
+          "repo_sources": [
+            "v2/evidence/summary.json",
+            "v2/protocol.json"
+          ],
+          "video_end_s_exclusive": 61,
+          "video_start_s": 47
+        }
+      ],
+      "sha256": "3b90084eff79563871dd5830f29117d5bb20846e3429b9b6459f2bb2f79f9b3c"
+    },
+    "g1-v2-learning.mp4": {
+      "bytes": 8295721,
+      "duration_s": 173,
+      "segments": [
+        {
+          "kind": "opening",
+          "still_at_archive_s": 5,
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              9.802
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 33,
+              "failure_time_s": 9.802,
+              "failures": [
+                "torso_tilt",
+                "incomplete_duration",
+                "distance",
+                "slip"
+              ],
+              "fell": true,
+              "forward_m": 4.2274521310570705,
+              "invalid": false,
+              "lateral_m": -0.45080927556181927,
+              "max_abs_y_m": 0.45080927556181927,
+              "score": -16.188734676077072,
+              "slip_mps": 0.09390321943984106,
+              "steps": 4901,
+              "success": false,
+              "survived_s": 9.802,
+              "vx_rmse_mps": 0.44805473207197655
+            },
+            "path": "live/hl/revisions/001/evaluation/train__T1-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T1-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.2098472919926918,
+                  -0.26192216548584757,
+                  0.0
+                ],
+                "velocity": [
+                  0.019385420925672577,
+                  -0.007462979051731282,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "f82cdd006c90038d0a7fdaaf7ff318985a81a7209507961d70c50bd6c652083d",
+            "terminal_world_vx_mps": 2.0673074218359115
+          },
+          "video_end_s_exclusive": 11,
+          "video_start_s": 0
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Estimate a lateral capture offset from filtered world Y velocity and position. Apply it in swing only with support on the opposite foot.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/001/change.diff",
+            "context.json": "live/hl/revisions/001/context.json",
+            "evaluation/result.json": "live/hl/revisions/001/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/001/parent.dsl",
+            "proposal.json": "live/hl/revisions/001/proposal.json",
+            "record.json": "live/hl/revisions/001/record.json",
+            "selection_receipt.json": "live/hl/revisions/001/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/001/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,13 @@",
+              "+    tmp_bias = clip(0.16 * (m0 + 0.5 * y), -0.045, 0.045)",
+              "+    if swing > 0.16 and tmp_other > 70.0:",
+              "+        tmp_step = tmp_bias * tmp_air * tmp_support * swing",
+              "+        hip_roll = hip_roll + tmp_step",
+              "+        ankle_roll = ankle_roll - 0.7 * tmp_step"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                12,
+                16
+              ]
+            ]
+          },
+          "feedback": "Fixed / T1-y-20 drifted from +0.044 m at 4.50 s to +0.467 m at 8.40 s.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [
+                4.5,
+                8.4
+              ],
+              "evaluation": "live/fixed/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 34,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.0530923909918224,
+                  "invalid": false,
+                  "lateral_m": 0.4682456952955466,
+                  "max_abs_y_m": 0.4912833803331305,
+                  "score": 111.9389921404651,
+                  "slip_mps": 0.06380973990974673,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.16995616524483564
+                },
+                "path": "live/fixed/evaluation/train__T1-y-20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y-20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": -20
+                },
+                "sha256": "13a9d281715c92f444df705d0fd1124136574ec2d6fdafbaeef7f00d31cb50fe",
+                "terminal_world_vx_mps": 0.5076610678235444
+              }
+            },
+            {
+              "diagnostic_times_s": [],
+              "evaluation": "live/hl/revisions/001/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 34,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 2.9386828592943326,
+                  "invalid": false,
+                  "lateral_m": 0.2703186171042157,
+                  "max_abs_y_m": 0.29936014333739236,
+                  "score": 113.56922044666152,
+                  "slip_mps": 0.061497548399741385,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.16554845713568528
+                },
+                "path": "live/hl/revisions/001/evaluation/train__T1-y-20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y-20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": -20
+                },
+                "sha256": "a699d9996e50d4069802e1bf39e48e8c880287cbc667d79ca1c4622361713d47",
+                "terminal_world_vx_mps": 0.4610530047739388
+              }
+            }
+          ],
+          "followup": "002 used the late forward surge in T1-y+20 to design a speed governor.",
+          "followup_sources": [
+            "live/hl/revisions/002/proposal.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 16,
+          "revision": "001",
+          "selection_reason": "increased_falls",
+          "selection_start_s": 26,
+          "terminal_display_from_s": 25.84,
+          "training_aggregate": {
+            "episode_wall_s": 80.20990050200089,
+            "episodes": 9,
+            "falls": 1,
+            "invalid": 0,
+            "score": 35.653953519125594,
+            "steps": 44901,
+            "successes": 8
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              9.802
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 33,
+              "failure_time_s": 9.802,
+              "failures": [
+                "torso_tilt",
+                "incomplete_duration",
+                "distance",
+                "slip"
+              ],
+              "fell": true,
+              "forward_m": 4.2274521310570705,
+              "invalid": false,
+              "lateral_m": -0.45080927556181927,
+              "max_abs_y_m": 0.45080927556181927,
+              "score": -16.188734676077072,
+              "slip_mps": 0.09390321943984106,
+              "steps": 4901,
+              "success": false,
+              "survived_s": 9.802,
+              "vx_rmse_mps": 0.44805473207197655
+            },
+            "path": "live/hl/revisions/001/evaluation/train__T1-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T1-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.2098472919926918,
+                  -0.26192216548584757,
+                  0.0
+                ],
+                "velocity": [
+                  0.019385420925672577,
+                  -0.007462979051731282,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "f82cdd006c90038d0a7fdaaf7ff318985a81a7209507961d70c50bd6c652083d",
+            "terminal_world_vx_mps": 2.0673074218359115
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 36,
+          "video_start_s": 11
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Keep 001’s lateral correction. Detect overspeed with filtered +X velocity, then reduce drive and steering with a slower release.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/002/change.diff",
+            "context.json": "live/hl/revisions/002/context.json",
+            "evaluation/result.json": "live/hl/revisions/002/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/002/parent.dsl",
+            "proposal.json": "live/hl/revisions/002/proposal.json",
+            "record.json": "live/hl/revisions/002/record.json",
+            "selection_receipt.json": "live/hl/revisions/002/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/002/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,20 @@",
+              "+    m1 = m1 + 0.018 * (world_vx - m1)",
+              "+    tmp_limit = 1.34 * command_mps + 0.08",
+              "+    if walk > 0.95 and m1 > tmp_limit:",
+              "+        m2 = min(1.0, m2 + 0.02)",
+              "+    else:",
+              "+        m2 = max(0.0, m2 - 0.004)",
+              "+    command = command - m2 * clip(0.9 * (m1 - 1.34 * command_mps), 0.0, 0.16)"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                7,
+                13
+              ]
+            ]
+          },
+          "feedback": "001 / T1-y+20 reached 0.61 m/s at 8.00 s and 0.95 m/s at 8.50 s, then tipped at 9.802 s.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [
+                8,
+                8.5,
+                9.802
+              ],
+              "evaluation": "live/hl/revisions/001/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  9.802
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 33,
+                  "failure_time_s": 9.802,
+                  "failures": [
+                    "torso_tilt",
+                    "incomplete_duration",
+                    "distance",
+                    "slip"
+                  ],
+                  "fell": true,
+                  "forward_m": 4.2274521310570705,
+                  "invalid": false,
+                  "lateral_m": -0.45080927556181927,
+                  "max_abs_y_m": 0.45080927556181927,
+                  "score": -16.188734676077072,
+                  "slip_mps": 0.09390321943984106,
+                  "steps": 4901,
+                  "success": false,
+                  "survived_s": 9.802,
+                  "vx_rmse_mps": 0.44805473207197655
+                },
+                "path": "live/hl/revisions/001/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "f82cdd006c90038d0a7fdaaf7ff318985a81a7209507961d70c50bd6c652083d",
+                "terminal_world_vx_mps": 2.0673074218359115
+              }
+            }
+          ],
+          "followup": "003 used the slip and pitch rise before the governor engaged to change the landing rule.",
+          "followup_sources": [
+            "live/hl/revisions/003/proposal.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 41,
+          "revision": "002",
+          "selection_reason": "increased_falls",
+          "selection_start_s": 51,
+          "terminal_display_from_s": 50.76,
+          "training_aggregate": {
+            "episode_wall_s": 142.9333901429991,
+            "episodes": 9,
+            "falls": 1,
+            "invalid": 0,
+            "score": 34.681030302202096,
+            "steps": 44878,
+            "successes": 8
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              9.756
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 33,
+              "failure_time_s": 9.756,
+              "failures": [
+                "torso_tilt",
+                "incomplete_duration",
+                "distance",
+                "slip"
+              ],
+              "fell": true,
+              "forward_m": 4.550210059121494,
+              "invalid": false,
+              "lateral_m": -0.33412994941000645,
+              "max_abs_y_m": 0.33412994941000645,
+              "score": -17.810305099259974,
+              "slip_mps": 0.09503424520608898,
+              "steps": 4878,
+              "success": false,
+              "survived_s": 9.756,
+              "vx_rmse_mps": 0.5627392736715783
+            },
+            "path": "live/hl/revisions/002/evaluation/train__T1-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T1-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.2098472919926918,
+                  -0.26192216548584757,
+                  0.0
+                ],
+                "velocity": [
+                  0.019385420925672577,
+                  -0.007462979051731282,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "5b17c6868024e7c155f2d8df1d6f5e9b4a4385ee0330ecf96ae6a5a9a0bf68c4",
+            "terminal_world_vx_mps": 2.62754957560543
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 61,
+          "video_start_s": 36
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Gate lateral steering on persistent lane error and support. Reach forward with the unloaded descending foot when the body pitches forward.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/003/change.diff",
+            "context.json": "live/hl/revisions/003/context.json",
+            "evaluation/result.json": "live/hl/revisions/003/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/003/parent.dsl",
+            "proposal.json": "live/hl/revisions/003/proposal.json",
+            "record.json": "live/hl/revisions/003/record.json",
+            "selection_receipt.json": "live/hl/revisions/003/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/003/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,22 @@",
+              "+    if walk > 0.9 and cos(phase) * sign < 0.0 and tmp_own < 45.0 and swing > 0.1:",
+              "+        tmp_catch = clip(pitch - 0.075, 0.0, 0.12)",
+              "+        hip_pitch = hip_pitch - 0.45 * tmp_catch",
+              "+        knee_target = knee_target - 0.48 * tmp_catch",
+              "+        ankle_pitch = ankle_pitch + 0.60 * tmp_catch"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                21,
+                25
+              ]
+            ]
+          },
+          "feedback": "001 and 002 / T1-y+20 reached 0.361 m/s peak foot slip and 0.962 rad/s pitch rate at 7.88 s.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [
+                7.88
+              ],
+              "evaluation": "live/hl/revisions/001/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  9.802
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 33,
+                  "failure_time_s": 9.802,
+                  "failures": [
+                    "torso_tilt",
+                    "incomplete_duration",
+                    "distance",
+                    "slip"
+                  ],
+                  "fell": true,
+                  "forward_m": 4.2274521310570705,
+                  "invalid": false,
+                  "lateral_m": -0.45080927556181927,
+                  "max_abs_y_m": 0.45080927556181927,
+                  "score": -16.188734676077072,
+                  "slip_mps": 0.09390321943984106,
+                  "steps": 4901,
+                  "success": false,
+                  "survived_s": 9.802,
+                  "vx_rmse_mps": 0.44805473207197655
+                },
+                "path": "live/hl/revisions/001/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "f82cdd006c90038d0a7fdaaf7ff318985a81a7209507961d70c50bd6c652083d",
+                "terminal_world_vx_mps": 2.0673074218359115
+              }
+            },
+            {
+              "diagnostic_times_s": [
+                7.88
+              ],
+              "evaluation": "live/hl/revisions/002/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  9.756
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 33,
+                  "failure_time_s": 9.756,
+                  "failures": [
+                    "torso_tilt",
+                    "incomplete_duration",
+                    "distance",
+                    "slip"
+                  ],
+                  "fell": true,
+                  "forward_m": 4.550210059121494,
+                  "invalid": false,
+                  "lateral_m": -0.33412994941000645,
+                  "max_abs_y_m": 0.33412994941000645,
+                  "score": -17.810305099259974,
+                  "slip_mps": 0.09503424520608898,
+                  "steps": 4878,
+                  "success": false,
+                  "survived_s": 9.756,
+                  "vx_rmse_mps": 0.5627392736715783
+                },
+                "path": "live/hl/revisions/002/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "5b17c6868024e7c155f2d8df1d6f5e9b4a4385ee0330ecf96ae6a5a9a0bf68c4",
+                "terminal_world_vx_mps": 2.62754957560543
+              }
+            },
+            {
+              "diagnostic_times_s": [
+                7.88
+              ],
+              "evaluation": "live/fixed/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 34,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.0605727118059143,
+                  "invalid": false,
+                  "lateral_m": 0.38061046256520303,
+                  "max_abs_y_m": 0.4849293582697391,
+                  "score": 111.85950118966527,
+                  "slip_mps": 0.06468967591847002,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.17653871893914033
+                },
+                "path": "live/fixed/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "f9e423095c93a3eed47c64563875ce8e781f800ec46ef5b0de596470edea5703",
+                "terminal_world_vx_mps": 0.754001586538974
+              }
+            },
+            {
+              "diagnostic_times_s": [
+                7.7,
+                8.5
+              ],
+              "evaluation": "live/hl/revisions/003/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  8.598
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": null,
+                  "alternations": 28,
+                  "failure_time_s": 8.598,
+                  "failures": [
+                    "torso_tilt",
+                    "incomplete_duration",
+                    "slip"
+                  ],
+                  "fell": true,
+                  "forward_m": 3.587883284032947,
+                  "invalid": false,
+                  "lateral_m": 0.14910176291811036,
+                  "max_abs_y_m": 0.43773949755382985,
+                  "score": -15.440261745252556,
+                  "slip_mps": 0.09262544395729484,
+                  "steps": 4299,
+                  "success": false,
+                  "survived_s": 8.598,
+                  "vx_rmse_mps": 0.4247476249438819
+                },
+                "path": "live/hl/revisions/003/evaluation/train__T3-y+00.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T3-y+00",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.08004439051219406,
+                      0.38633079588600894,
+                      0.0
+                    ],
+                    "velocity": [
+                      -0.0010493176090636512,
+                      0.007202115827326598,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 0
+                },
+                "sha256": "aeee688e835d18fbe264b726f1b8032611b713c2f926a34c0266f8ab816efeb5",
+                "terminal_world_vx_mps": 1.3623384520477149
+              }
+            }
+          ],
+          "followup": "004 used 003’s surges, including T3-y+00, to drop the sagittal changes and test outside-foot steering.",
+          "followup_sources": [
+            "live/hl/revisions/004/proposal.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 66,
+          "revision": "003",
+          "selection_reason": "increased_falls",
+          "selection_start_s": 76,
+          "terminal_display_from_s": 74.64,
+          "training_aggregate": {
+            "episode_wall_s": 86.65224908000073,
+            "episodes": 9,
+            "falls": 8,
+            "invalid": 0,
+            "score": -20.05587167039397,
+            "steps": 41705,
+            "successes": 0
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              8.638
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 27,
+              "failure_time_s": 8.638,
+              "failures": [
+                "torso_tilt",
+                "incomplete_duration",
+                "distance",
+                "slip"
+              ],
+              "fell": true,
+              "forward_m": 3.750276832524243,
+              "invalid": false,
+              "lateral_m": 0.06538120705987414,
+              "max_abs_y_m": 0.4489079270712969,
+              "score": -16.413461677949044,
+              "slip_mps": 0.09840217692978018,
+              "steps": 4319,
+              "success": false,
+              "survived_s": 8.638,
+              "vx_rmse_mps": 0.4438508482003708
+            },
+            "path": "live/hl/revisions/003/evaluation/train__T1-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T1-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.2098472919926918,
+                  -0.26192216548584757,
+                  0.0
+                ],
+                "velocity": [
+                  0.019385420925672577,
+                  -0.007462979051731282,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "5abe80b76304231d3d1f02eb254e0f5f6f3594dfbda7e9c5ccc6d0fd8f79b50f",
+            "terminal_world_vx_mps": 1.5940210796260694
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 86,
+          "video_start_s": 61
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Latch a walking reference after stable two-foot support. Cap the speed increase through crouch, then apply a lower steady reference.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/008/change.diff",
+            "context.json": "live/hl/revisions/008/context.json",
+            "evaluation/result.json": "live/hl/revisions/008/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/008/parent.dsl",
+            "proposal.json": "live/hl/revisions/008/proposal.json",
+            "record.json": "live/hl/revisions/008/record.json",
+            "selection_receipt.json": "live/hl/revisions/008/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/008/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,14 @@",
+              "+    if t > 0.78 and m0 >= 0.19:",
+              "+        m1 = 1.0",
+              "+    if m1 > 0.0 or command > 0.0:",
+              "+        tmp_reference = clip(0.50 + 0.58 * (command_mps - 0.30), 0.39, 0.66)",
+              "+        if crouch < 0.53:",
+              "+            command = min(tmp_reference, speed + 0.22)",
+              "+        else:",
+              "+            command = tmp_reference"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                10,
+                17
+              ]
+            ]
+          },
+          "feedback": "007 / T1-y+20 went 3.306 m with 0.209 m/s speed RMSE after a quiet start.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [],
+              "evaluation": "live/hl/revisions/007/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 36,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.3058829375743084,
+                  "invalid": false,
+                  "lateral_m": 0.2935089927734684,
+                  "max_abs_y_m": 0.4953799887769626,
+                  "score": 110.46458413880153,
+                  "slip_mps": 0.06832533915603016,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.20858383203229336
+                },
+                "path": "live/hl/revisions/007/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "e9c6ce720b9dce47cfc7cd9e9a6d35bd0deb0db399bc539a9bb0a8cc2f07a04e",
+                "terminal_world_vx_mps": 0.8758963907116789
+              }
+            },
+            {
+              "diagnostic_times_s": [
+                8.86,
+                9.58
+              ],
+              "evaluation": "live/hl/revisions/008/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 36,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.2707447283115885,
+                  "invalid": false,
+                  "lateral_m": 0.2722857855323813,
+                  "max_abs_y_m": 0.4984410047358973,
+                  "score": 110.46317682036016,
+                  "slip_mps": 0.06983120820781967,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.21265637231773127
+                },
+                "path": "live/hl/revisions/008/evaluation/train__T1-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T1-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.2098472919926918,
+                      -0.26192216548584757,
+                      0.0
+                    ],
+                    "velocity": [
+                      0.019385420925672577,
+                      -0.007462979051731282,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "e6567a70c32186a47c055a5cd5be26c8263e93dc8fc04ec6b8d4903cbab6a90a",
+                "terminal_world_vx_mps": 1.1765864233503616
+              }
+            }
+          ],
+          "followup": "009 used the low support in 008 to test gait-phase timing during the exchange.",
+          "followup_sources": [
+            "live/hl/revisions/009/proposal.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 91,
+          "revision": "008",
+          "selection_reason": "strict_training_improvement_absent",
+          "selection_start_s": 101,
+          "terminal_display_from_s": 101.0,
+          "training_aggregate": {
+            "episode_wall_s": 48.3896833710005,
+            "episodes": 9,
+            "falls": 0,
+            "invalid": 0,
+            "score": 111.09678232556342,
+            "steps": 45000,
+            "successes": 9
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              10.0
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 36,
+              "failure_time_s": null,
+              "failures": [],
+              "fell": false,
+              "forward_m": 3.2707447283115885,
+              "invalid": false,
+              "lateral_m": 0.2722857855323813,
+              "max_abs_y_m": 0.4984410047358973,
+              "score": 110.46317682036016,
+              "slip_mps": 0.06983120820781967,
+              "steps": 5000,
+              "success": true,
+              "survived_s": 10.0,
+              "vx_rmse_mps": 0.21265637231773127
+            },
+            "path": "live/hl/revisions/008/evaluation/train__T1-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T1-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.2098472919926918,
+                  -0.26192216548584757,
+                  0.0
+                ],
+                "velocity": [
+                  0.019385420925672577,
+                  -0.007462979051731282,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "e6567a70c32186a47c055a5cd5be26c8263e93dc8fc04ec6b8d4903cbab6a90a",
+            "terminal_world_vx_mps": 1.1765864233503616
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 111,
+          "video_start_s": 86
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Use a clipped speed error in place of a second speed check. Fold the constant window factor into the hip gain.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/015/change.diff",
+            "context.json": "live/hl/revisions/015/context.json",
+            "evaluation/result.json": "live/hl/revisions/015/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/015/parent.dsl",
+            "proposal.json": "live/hl/revisions/015/proposal.json",
+            "record.json": "live/hl/revisions/015/record.json",
+            "selection_receipt.json": "live/hl/revisions/015/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/015/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,34 @@",
+              "+    if tmp_own < 35.0 and cos(phase) * sign < 0.0:",
+              "+        tmp_window = swing * (1.0 - swing)",
+              "+        tmp_error = clip(m4 - 0.43, 0.0, 0.30)",
+              "+        tmp_guard = clip((pitch - 0.035) / 0.06, 0.0, 1.0)",
+              "+        hip_pitch = hip_pitch - 1.36 * tmp_error * tmp_guard * tmp_window"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                33,
+                37
+              ]
+            ]
+          },
+          "feedback": "013 / T3-y+20 had both feet unloaded at 9.20 and 9.45 s. Proposal 014 exceeded the syntax-tree limit by six nodes.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [
+                9.2,
+                9.45
+              ],
+              "evaluation": "live/hl/revisions/013/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 36,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.600881983778584,
+                  "invalid": false,
+                  "lateral_m": -0.18385266202297904,
+                  "max_abs_y_m": 0.34499012551717184,
+                  "score": 109.4313732732663,
+                  "slip_mps": 0.07629317475473599,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.2930808778354692
+                },
+                "path": "live/hl/revisions/013/evaluation/train__T3-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T3-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.08004439051219406,
+                      0.38633079588600894,
+                      0.0
+                    ],
+                    "velocity": [
+                      -0.0010493176090636512,
+                      0.007202115827326598,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "f94737ec60fa106fb0af1dec3469f1aba15df9d37a3860f6b1bbbea5ab6e5c7e",
+                "terminal_world_vx_mps": 1.1080467184699134
+              }
+            },
+            {
+              "diagnostic_times_s": [],
+              "evaluation": "live/hl/revisions/010/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 37,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.6202981268401695,
+                  "invalid": false,
+                  "lateral_m": -0.15500860931261717,
+                  "max_abs_y_m": 0.34499012551717184,
+                  "score": 109.32773340480738,
+                  "slip_mps": 0.07508296673165189,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.29934968052542754
+                },
+                "path": "live/hl/revisions/010/evaluation/train__T3-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T3-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.08004439051219406,
+                      0.38633079588600894,
+                      0.0
+                    ],
+                    "velocity": [
+                      -0.0010493176090636512,
+                      0.007202115827326598,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "89e1e1f65186444e0682c0482c6e82133b1d9e1aa1527d09b4bdd6c2c1221b45",
+                "terminal_world_vx_mps": 1.2675508912957631
+              }
+            },
+            {
+              "diagnostic_times_s": [
+                9.1,
+                9.4
+              ],
+              "evaluation": "live/hl/revisions/015/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 36,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.5152877907691007,
+                  "invalid": false,
+                  "lateral_m": -0.10331224415464918,
+                  "max_abs_y_m": 0.34499012551717184,
+                  "score": 110.11839069939815,
+                  "slip_mps": 0.0739811127306989,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.26538574544276544
+                },
+                "path": "live/hl/revisions/015/evaluation/train__T3-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T3-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.08004439051219406,
+                      0.38633079588600894,
+                      0.0
+                    ],
+                    "velocity": [
+                      -0.0010493176090636512,
+                      0.007202115827326598,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "39e6f57b689bb8daf5768a288e107698c504477cbb2c8d7702968163a0d3c799",
+                "terminal_world_vx_mps": 0.9903524347248417
+              }
+            },
+            {
+              "code_and_submission": [
+                "live/hl/revisions/014/proposal.json",
+                "live/hl/revisions/014/record.json"
+              ]
+            }
+          ],
+          "followup": "016 used 015’s remaining unloaded samples at 9.10 and 9.40 s to change foot orientation.",
+          "followup_sources": [
+            "live/hl/revisions/016/proposal.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 116,
+          "revision": "015",
+          "selection_reason": "strict_training_improvement_absent",
+          "selection_start_s": 126,
+          "terminal_display_from_s": 126.0,
+          "training_aggregate": {
+            "episode_wall_s": 51.38046047599346,
+            "episodes": 9,
+            "falls": 0,
+            "invalid": 0,
+            "score": 111.34047619949979,
+            "steps": 45000,
+            "successes": 9
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              10.0
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 36,
+              "failure_time_s": null,
+              "failures": [],
+              "fell": false,
+              "forward_m": 3.5152877907691007,
+              "invalid": false,
+              "lateral_m": -0.10331224415464918,
+              "max_abs_y_m": 0.34499012551717184,
+              "score": 110.11839069939815,
+              "slip_mps": 0.0739811127306989,
+              "steps": 5000,
+              "success": true,
+              "survived_s": 10.0,
+              "vx_rmse_mps": 0.26538574544276544
+            },
+            "path": "live/hl/revisions/015/evaluation/train__T3-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T3-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.08004439051219406,
+                  0.38633079588600894,
+                  0.0
+                ],
+                "velocity": [
+                  -0.0010493176090636512,
+                  0.007202115827326598,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "39e6f57b689bb8daf5768a288e107698c504477cbb2c8d7702968163a0d3c799",
+            "terminal_world_vx_mps": 0.9903524347248417
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 136,
+          "video_start_s": 111
+        },
+        {
+          "accepted": false,
+          "agent_rationale_summary": "Pair the reach with toe lift during unloaded descent. The proposal aimed for heel-first contact and release once the foot loaded.",
+          "archive_sources": {
+            "change.diff": "live/hl/revisions/016/change.diff",
+            "context.json": "live/hl/revisions/016/context.json",
+            "evaluation/result.json": "live/hl/revisions/016/evaluation/result.json",
+            "parent.dsl": "live/hl/revisions/016/parent.dsl",
+            "proposal.json": "live/hl/revisions/016/proposal.json",
+            "record.json": "live/hl/revisions/016/record.json",
+            "selection_receipt.json": "live/hl/revisions/016/selection_receipt.json",
+            "source.dsl": "live/hl/revisions/016/source.dsl"
+          },
+          "arm": "hl",
+          "diff_excerpt": {
+            "displayed_lines": [
+              "--- parent.dsl",
+              "+++ source.dsl",
+              "@@ -0,0 +1,35 @@",
+              "+    if tmp_own < 35.0 and cos(phase) * sign < 0.0:",
+              "+        tmp_error = clip(m4 - 0.43, 0.0, 0.30)",
+              "+        tmp_guard = clip((pitch - 0.035) / 0.06, 0.0, 1.0)",
+              "+        tmp_reach = 0.85 * tmp_error * tmp_guard * swing",
+              "+        hip_pitch = hip_pitch - tmp_reach",
+              "+        ankle_pitch = ankle_pitch - 0.60 * tmp_reach"
+            ],
+            "line_ranges_inclusive": [
+              [
+                1,
+                3
+              ],
+              [
+                33,
+                38
+              ]
+            ]
+          },
+          "feedback": "015 / T3-y+20 still had zero load on both feet at 9.10 and 9.40 s despite better speed tracking.",
+          "feedback_sources": [
+            {
+              "diagnostic_times_s": [
+                9.1,
+                9.4
+              ],
+              "evaluation": "live/hl/revisions/015/evaluation/result.json",
+              "trajectory": {
+                "archive_time_s": [
+                  0,
+                  10.0
+                ],
+                "episode_metrics": {
+                  "actual_push_range_steps": [
+                    1500,
+                    1550
+                  ],
+                  "alternations": 36,
+                  "failure_time_s": null,
+                  "failures": [],
+                  "fell": false,
+                  "forward_m": 3.5152877907691007,
+                  "invalid": false,
+                  "lateral_m": -0.10331224415464918,
+                  "max_abs_y_m": 0.34499012551717184,
+                  "score": 110.11839069939815,
+                  "slip_mps": 0.0739811127306989,
+                  "steps": 5000,
+                  "success": true,
+                  "survived_s": 10.0,
+                  "vx_rmse_mps": 0.26538574544276544
+                },
+                "path": "live/hl/revisions/015/evaluation/train__T3-y+20.npz",
+                "scenario": {
+                  "command_mps": 0.3,
+                  "friction": 0.85,
+                  "id": "T3-y+20",
+                  "initial": {
+                    "rpy_deg": [
+                      -0.08004439051219406,
+                      0.38633079588600894,
+                      0.0
+                    ],
+                    "velocity": [
+                      -0.0010493176090636512,
+                      0.007202115827326598,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  "push_duration_steps": 50,
+                  "push_start_step": 1500,
+                  "push_y_n": 20
+                },
+                "sha256": "39e6f57b689bb8daf5768a288e107698c504477cbb2c8d7702968163a0d3c799",
+                "terminal_world_vx_mps": 0.9903524347248417
+              }
+            }
+          ],
+          "followup": "016 was the last program submission. The freeze kept the V1 incumbent.",
+          "followup_sources": [
+            "live/frozen.json"
+          ],
+          "kind": "training_revision",
+          "motion_start_s": 141,
+          "revision": "016",
+          "selection_reason": "strict_training_improvement_absent",
+          "selection_start_s": 151,
+          "terminal_display_from_s": 151.0,
+          "training_aggregate": {
+            "episode_wall_s": 46.66538959999889,
+            "episodes": 9,
+            "falls": 0,
+            "invalid": 0,
+            "score": 51.81824001794246,
+            "steps": 45000,
+            "successes": 8
+          },
+          "trajectory": {
+            "archive_time_s": [
+              0,
+              10.0
+            ],
+            "episode_metrics": {
+              "actual_push_range_steps": [
+                1500,
+                1550
+              ],
+              "alternations": 36,
+              "failure_time_s": null,
+              "failures": [
+                "slip"
+              ],
+              "fell": false,
+              "forward_m": 3.3524236245996972,
+              "invalid": false,
+              "lateral_m": -0.058681832030708946,
+              "max_abs_y_m": 0.34499012551717184,
+              "score": 10.914663730135938,
+              "slip_mps": 0.08306823356996702,
+              "steps": 5000,
+              "success": false,
+              "survived_s": 10.0,
+              "vx_rmse_mps": 0.22155190360794588
+            },
+            "path": "live/hl/revisions/016/evaluation/train__T3-y+20.npz",
+            "scenario": {
+              "command_mps": 0.3,
+              "friction": 0.85,
+              "id": "T3-y+20",
+              "initial": {
+                "rpy_deg": [
+                  -0.08004439051219406,
+                  0.38633079588600894,
+                  0.0
+                ],
+                "velocity": [
+                  -0.0010493176090636512,
+                  0.007202115827326598,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              "push_duration_steps": 50,
+              "push_start_step": 1500,
+              "push_y_n": 20
+            },
+            "sha256": "b1f5267c79c332e413f7092c3dc8a618e1ca0708aa34aa047d4e2705137cf295",
+            "terminal_world_vx_mps": 0.6639236232845447
+          },
+          "v1_training_score_points": 111.93050523250807,
+          "video_end_s_exclusive": 161,
+          "video_start_s": 136
+        },
+        {
+          "archive_sources": [
+            "live/frozen.json",
+            "holdout/result.json"
+          ],
+          "kind": "selection_results",
+          "repo_sources": [
+            "v2/evidence/frozen.json",
+            "v2/evidence/training.csv",
+            "v2/evidence/summary.json"
+          ],
+          "video_end_s_exclusive": 173,
+          "video_start_s": 161
+        }
+      ],
+      "sha256": "ef493741369b2856784ca59f077fbf953ef2ad5f34f47da9e4dfd2048cdb70a5"
+    }
+  },
+  "metrics": {
+    "fall": "0 before terminal, then archived fell as 0 or 1",
+    "forward_m": "qpos[i,0] - qpos[0,0]",
+    "landings": "confirmed alternating archived landings through completed interval i-1",
+    "lateral_m": "qpos[i,1] - qpos[0,1]",
+    "score_points": "archived terminal episode score only",
+    "speed_mps": "qvel[i,0], signed world +X velocity",
+    "steps": "i, completed 2 ms integration intervals",
+    "training_and_holdout_score_points": "0.55 × worst episode score + 0.45 × mean episode score"
+  },
+  "rendering": {
+    "camera": {
+      "azimuth": 130,
+      "distance": 2.42,
+      "elevation": -18,
+      "lookat_relative_to_pelvis_xy_m": [
+        0.15,
+        0
+      ],
+      "lookat_world_z_m": 0.65
+    },
+    "method": "SavedStateRenderer.frame",
+    "module": "v2/replay_v2.py",
+    "physics": "Set archived qpos, qvel and time and call mj_forward for render geometry only.",
+    "sampling": "Nearest native state to each 1/25 s tick, clamped to the archived terminal state.",
+    "v1_render_reuse": "Fixed pixels also displayed for HL and HL+CEM after exact state and metric equality checks."
+  },
+  "repo_files_sha256": {
+    "v2/evaluator.lock.json": "308c605260756dbccf097b7a5675567fd81630469fb215931b8fb149525bc438",
+    "v2/evidence/frozen.json": "b4b7aad0358b2852d5fdaab7ba56242e656c93e249abbd95e680d8d571d840f1",
+    "v2/evidence/holdout.csv": "619ebbbcba3e5a5b04f2033f1b09e7a445fdc5a31773d10b748f8030666db708",
+    "v2/evidence/summary.json": "ed71e7e1517fcbd18405c2c365624f88dd848c6f7cb51963c124158b752d82d4",
+    "v2/evidence/training.csv": "1fc6b256c7d884c9e9006f3b819cc6ff1e2f90333b2ae75cb69a13c5ab1cabbe",
+    "v2/evidence/training_snapshots.json": "d4f064e67290e10bb535b9933f0e24713b81e19a3db0d15e63392d0036475d81",
+    "v2/evidence/trajectory_manifest.json": "bc0c7e68c5e3e2f1539f3c4055aab83b4e27efe53ad08e609c46b05ff6db2b87",
+    "v2/make_demo_videos.py": "bcebe3c8e0790cb257ae3181f1796f12144aa215b1c3c9f094c47768a1df2fa5",
+    "v2/protocol.json": "6bda1271e3f13396b7718d6e345a3925873cfe3b411578f5e93419a31c268c9d",
+    "v2/replay_v2.py": "99b3b567ee3b1bbabdc14e9085f382f64a54c6b031cd519c624734810fcecaf4"
+  },
+  "schema_version": 1,
+  "video": {
+    "audio": false,
+    "codec": "h264",
+    "faststart": true,
+    "fps": 25,
+    "height": 1080,
+    "pixel_format": "yuv420p",
+    "width": 1920
+  }
+}

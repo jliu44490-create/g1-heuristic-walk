@@ -54,27 +54,43 @@ def verify(trace):
         raise RuntimeError("action replay differs from saved trajectory")
 
 
+class SavedStateRenderer:
+    """Render an archived pose and velocity without stepping the dynamics."""
+
+    def __init__(self, friction, width, height, *, azimuth=145, elevation=-18, distance=3.2):
+        self.model = robot_for(friction).model
+        self.data = mj.MjData(self.model)
+        self.camera = mj.MjvCamera()
+        self.camera.azimuth = azimuth
+        self.camera.elevation = elevation
+        self.camera.distance = distance
+        self.renderer = mj.Renderer(self.model, height=height, width=width)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.renderer.close()
+
+    def frame(self, qpos, qvel, time):
+        self.data.qpos[:], self.data.qvel[:], self.data.time = qpos, qvel, time
+        mj.mj_forward(self.model, self.data)
+        self.camera.lookat[:] = (qpos[0]+.15, qpos[1], .65)
+        self.renderer.update_scene(self.data, camera=self.camera)
+        return self.renderer.render()
+
+
 def render(trace, output):
     q, v, time = (trace[n] for n in ("qpos", "qvel", "time"))
-    model = robot_for(float(trace["friction"])).model
-    data = mj.MjData(model)
-    camera = mj.MjvCamera()
-    camera.azimuth = 145
-    camera.elevation = -18
-    camera.distance = 3.2
     width, height, fps = 640, 480, 25
     command = ["ffmpeg", "-nostdin", "-n", "-v", "error", "-f", "rawvideo", "-pixel_format", "rgb24",
                "-video_size", f"{width}x{height}", "-framerate", str(fps), "-i", "pipe:0",
                "-c:v", "libx264", "-pix_fmt", "yuv420p", output]
-    with mj.Renderer(model, height=height, width=width) as renderer, subprocess.Popen(
+    with SavedStateRenderer(float(trace["friction"]), width, height) as renderer, subprocess.Popen(
             command, stdin=subprocess.PIPE) as encoder:
         stride = round(1/(fps*float(trace["dt"])))
         for index in range(0, len(q), stride):
-            data.qpos[:], data.qvel[:], data.time = q[index], v[index], time[index]
-            mj.mj_forward(model, data)
-            camera.lookat[:] = (q[index, 0]+.15, q[index, 1], .65)
-            renderer.update_scene(data, camera=camera)
-            encoder.stdin.write(renderer.render().tobytes())
+            encoder.stdin.write(renderer.frame(q[index], v[index], time[index]).tobytes())
         encoder.stdin.close()
         if encoder.wait():
             raise RuntimeError("ffmpeg encoding failed")
